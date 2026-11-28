@@ -1,0 +1,33 @@
+% secciones/moscow.tex  (parte de Jordan)
+% main.tex ya pone la sección y ya carga array, booktabs, longtable y xcolor.
+% La categoría de cada requisito viene del acuerdo del grupo. La justificación de cada fila
+% la escribes tú con tus palabras; las dos que ya tienes (R-06 y R-07) son tus filas.
+% Antes de entregar no debe quedar ningún \pend (se ve en rojo en el PDF).
+\providecommand{\pend}[1]{\textcolor{red}{[Pendiente: #1]}}
+
+Cada requisito se clasificó como Must, Should, Could o Won't, y se comprobó que ningún Must dependa de un requisito de categoría inferior.
+
+\begingroup\small
+\begin{longtable}{>{\raggedright\arraybackslash}p{1.1cm} >{\raggedright\arraybackslash}p{1.8cm} >{\raggedright\arraybackslash}p{7.0cm} >{\raggedright\arraybackslash}p{4.0cm}}
+\caption{Tabla MoSCoW acordada}\\
+\toprule
+\textbf{ID} & \textbf{Categoría} & \textbf{Justificación del acuerdo} & \textbf{Roles a favor / en contra} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Categoría} & \textbf{Justificación del acuerdo} & \textbf{Roles a favor / en contra} \\
+\midrule
+\endhead
+R-01 & Must   & \pend{justificación} & \pend{roles} \\
+R-02 & Must   & \pend{justificación} & \pend{roles} \\
+R-03 & Should & \pend{justificación} & \pend{roles} \\
+R-04 & Must   & \pend{justificación} & \pend{roles} \\
+R-05 & Should & \pend{justificación} & \pend{roles} \\
+R-06 & Must   & R-01 y R-02 necesitan las mallas, notas y paralelos del sistema académico; sin eso no hay validación. & Desarrollador propuso sacarlo y luego aceptó mantenerlo; Gerente exige cumplir el plazo. \\
+R-07 & Must   & El primer día de inscripciones concentra la demanda de 3000 usuarios; se cubre con una prueba de carga previa. & Desarrollador propuso sacarlo y luego aceptó mantenerlo; Gerente exige cumplir el plazo. \\
+R-08 & Won't  & \pend{justificación} & \pend{roles} \\
+R-09 & Could  & \pend{justificación} & \pend{roles} \\
+R-10 & Must   & \pend{justificación} & \pend{roles} \\
+\bottomrule
+\end{longtable}
+\endgroup
