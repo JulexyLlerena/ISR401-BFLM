@@ -1,0 +1,118 @@
+\documentclass[11pt,a4paper]{article}
+
+% ---------- Paquetes ----------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla,es-nodecimaldot]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+
+% Columna de texto que se ajusta al ancho y alinea a la izquierda
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\renewcommand{\arraystretch}{1.3}
+
+% ---------- Datos de la tarea ----------
+\newcommand{\codigo}{GA-SIM-01}
+\newcommand{\nombretarea}{Simulación: priorización y negociación entre roles}
+\newcommand{\grupo}{BFLM}
+\newcommand{\repositorio}{https://github.com/JulexyLlerena/ISR401-BFLM}
+
+% ---------- Encabezado y pie ----------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small UTEQ · Ingeniería de Requerimientos (ISR-401)}
+\fancyhead[R]{\small \codigo{} · Grupo \grupo}
+\fancyfoot[C]{\small Página \thepage}
+\setlength{\headheight}{14pt}
+
+\begin{document}
+
+% ---------- Carátula ----------
+\begin{titlepage}
+  \centering
+  {\large Universidad Técnica Estatal de Quevedo\par}
+  {\large Facultad de Ciencias de la Computación\par}
+  {\large Carrera de Ingeniería en Software\par}
+  \vspace{1.5cm}
+  {\Large Ingeniería de Requerimientos (ISR-401)\par}
+  \vspace{0.8cm}
+  {\LARGE\bfseries \codigo\par}
+  \vspace{0.3cm}
+  {\Large \nombretarea\par}
+  \vspace{0.3cm}
+  {\large Caso: sistema «Inscripciones universitarias»\par}
+  \vspace{1.5cm}
+  {\large\bfseries Grupo \grupo\par}
+  \vspace{0.4cm}
+  {\large
+    Basurto Anchaguano Jordan Steven\par
+    Fuertes Calvo Landy Lorena\par
+    Llerena Abril Angelina Julexy\par
+    Monserrate Ochoa Erick Ariel\par}
+  \vspace{1.5cm}
+  {\large Docente: Gleiston Cicerón Guerrero Ulloa, PhD\par}
+  {\large Cuarto nivel · Paralelo A · SPA 2026--2027\par}
+  \vfill
+  {\large Fecha límite de entrega: sábado 28 de noviembre de 2026, 23:59\par}
+  \vspace{0.3cm}
+  {\small Repositorio: \url{\repositorio}\par}
+\end{titlepage}
+
+% ---------- Contenido ----------
+\section{Fundamento}
+\input{secciones/fundamento}
+
+\section{Roles asignados en la sesión}
+\begin{table}[h]
+  \centering
+  \caption{Rol que representó cada integrante durante la negociación.}
+  \label{tab:roles}
+  \begin{tabular}{ll}
+    \toprule
+    \textbf{Integrante} & \textbf{Rol} \\
+    \midrule
+    Basurto Anchaguano Jordan Steven  & Desarrollador \\
+    Fuertes Calvo Landy Lorena        & Usuario operativo \\
+    Llerena Abril Angelina Julexy     & Auditora \\
+    Monserrate Ochoa Erick Ariel      & Gerente \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Tabla MoSCoW acordada}
+\input{secciones/moscow}
+
+\section{Votación ponderada}
+\input{secciones/votacion}
+
+\section{Conflictos resueltos}
+\input{secciones/conflictos}
+
+\section{Declaración de uso de IA}
+% Llenar si se usó alguna herramienta de IA como apoyo; si no, indicarlo.
+\begin{tabularx}{\textwidth}{lL}
+  \toprule
+  \textbf{Campo} & \textbf{Detalle} \\
+  \midrule
+  Herramienta y versión &  \\
+  Propósito             &  \\
+  Cómo se verificó      &  \\
+  \bottomrule
+\end{tabularx}
+
+% ---------- Referencias ----------
+\nocite{*}
+\bibliographystyle{IEEEtran}
+\bibliography{referencias}
+
+\end{document}
