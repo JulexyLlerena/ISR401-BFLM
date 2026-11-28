@@ -20,6 +20,11 @@ R-02 & Must   & La validación automática evita las excepciones y los errores d
 R-03 & Should & Reduce las filas, pero toca datos de pago; entra cuando R-10 esté implementado y sin guardar datos de tarjeta. & Gerente lo quería desde el primer día y cedió; Auditora condicionó su entrada a R-10. \\
 R-04 & Must   & Hoy no queda registro de quién autorizó cada cambio; es una exigencia no negociable. & Auditora a favor; Usuario operativo aceptó a cambio de aprobar en un solo paso. \\
 R-05 & Should & Va en un solo paso, con motivo obligatorio y registro en la bitácora; la inscripción normal funciona sin él. & Usuario operativo lo pidió simple; Auditora cedió la doble aprobación. \\
+R-06 & Must   & R-01 y R-02 necesitan las mallas, notas y paralelos del sistema académico; sin eso no hay validación. & Desarrollador propuso sacarlo y luego aceptó mantenerlo; Gerente exige cumplir el plazo. \\
+R-07 & Must   & El primer día de inscripciones concentra la demanda de 3000 usuarios; se cubre con una prueba de carga previa. & Desarrollador propuso sacarlo y luego aceptó mantenerlo; Gerente exige cumplir el plazo. \\
+R-08 & Won't  & Son dos desarrollos nativos (Android e iOS) que no caben en el plazo; queda para la segunda versión. & Gerente cedió la app nativa; Desarrollador la planifica para después. \\
+R-09 & Could  & Es útil para decidir, pero no bloquea la inscripción. & Desarrollador pidió bajarlo y Gerente aceptó. \\
+R-10 & Must   & Lo exige la ley de protección de datos personales; la pasarela externa maneja los datos de tarjeta. & Auditora a favor; Gerente aceptó para que R-03 pueda entrar. \\
 \bottomrule
 \end{longtable}
 \endgroup
