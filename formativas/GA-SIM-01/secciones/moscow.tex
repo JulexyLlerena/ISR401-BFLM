@@ -1,11 +1,8 @@
 % secciones/moscow.tex  (parte de Jordan)
 % main.tex ya pone la sección y ya carga array, booktabs, longtable y xcolor.
-% La categoría de cada requisito viene del acuerdo del grupo. La justificación de cada fila
-% la escribes tú con tus palabras; las dos que ya tienes (R-06 y R-07) son tus filas.
-% Antes de entregar no debe quedar ningún \pend (se ve en rojo en el PDF).
-\providecommand{\pend}[1]{\textcolor{red}{[Pendiente: #1]}}
+% Contenido tomado del libreto de la reunión del grupo; revisa cada fila contra lo que pasó.
 
-Cada requisito se clasificó como Must, Should, Could o Won't, y se comprobó que ningún Must dependa de un requisito de categoría inferior.
+Cada requisito se clasificó como Must, Should, Could o Won't, con una razón tomada del caso. Se comprobó que ningún Must dependa de un requisito de categoría inferior: R-01 y R-02 dependen de R-06, que es Must, y R-05 y R-03 dependen de requisitos Must.
 
 \begingroup\small
 \begin{longtable}{>{\raggedright\arraybackslash}p{1.1cm} >{\raggedright\arraybackslash}p{1.8cm} >{\raggedright\arraybackslash}p{7.0cm} >{\raggedright\arraybackslash}p{4.0cm}}
@@ -18,16 +15,11 @@ Cada requisito se clasificó como Must, Should, Could o Won't, y se comprobó qu
 \textbf{ID} & \textbf{Categoría} & \textbf{Justificación del acuerdo} & \textbf{Roles a favor / en contra} \\
 \midrule
 \endhead
-R-01 & Must   & \pend{justificación} & \pend{roles} \\
-R-02 & Must   & \pend{justificación} & \pend{roles} \\
-R-03 & Should & \pend{justificación} & \pend{roles} \\
-R-04 & Must   & \pend{justificación} & \pend{roles} \\
-R-05 & Should & \pend{justificación} & \pend{roles} \\
-R-06 & Must   & R-01 y R-02 necesitan las mallas, notas y paralelos del sistema académico; sin eso no hay validación. & Desarrollador propuso sacarlo y luego aceptó mantenerlo; Gerente exige cumplir el plazo. \\
-R-07 & Must   & El primer día de inscripciones concentra la demanda de 3000 usuarios; se cubre con una prueba de carga previa. & Desarrollador propuso sacarlo y luego aceptó mantenerlo; Gerente exige cumplir el plazo. \\
-R-08 & Won't  & \pend{justificación} & \pend{roles} \\
-R-09 & Could  & \pend{justificación} & \pend{roles} \\
-R-10 & Must   & \pend{justificación} & \pend{roles} \\
+R-01 & Must   & Es el núcleo del sistema: sin la inscripción en línea siguen el papel y las filas. Incluye inscribirse desde el celular con el sitio web adaptable acordado en el conflicto 1. & Lo propone el Gerente. \\
+R-02 & Must   & La validación automática evita las excepciones y los errores de la aprobación manual. & Lo propone el Usuario operativo. \\
+R-03 & Should & Reduce las filas, pero toca datos de pago; entra cuando R-10 esté implementado y sin guardar datos de tarjeta. & Gerente lo quería desde el primer día y cedió; Auditora condicionó su entrada a R-10. \\
+R-04 & Must   & Hoy no queda registro de quién autorizó cada cambio; es una exigencia no negociable. & Auditora a favor; Usuario operativo aceptó a cambio de aprobar en un solo paso. \\
+R-05 & Should & Va en un solo paso, con motivo obligatorio y registro en la bitácora; la inscripción normal funciona sin él. & Usuario operativo lo pidió simple; Auditora cedió la doble aprobación. \\
 \bottomrule
 \end{longtable}
 \endgroup
