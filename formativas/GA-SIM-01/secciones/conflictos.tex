@@ -1,0 +1,40 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{array,booktabs,longtable,xcolor,url}
+\usepackage[hidelinks]{hyperref}
+
+\begin{document}
+
+\section{Lista de conflictos resueltos}
+
+% INICIO: copiar desde aquí a secciones/conflictos.tex
+Los conflictos siguientes ocurrieron durante la sesión de negociación del grupo. Cada acuerdo se refleja en la tabla MoSCoW.
+
+\begingroup\small
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.8cm} >{\raggedright\arraybackslash}p{2.5cm} >{\raggedright\arraybackslash}p{3.9cm} >{\raggedright\arraybackslash}p{2.0cm} >{\raggedright\arraybackslash}p{4.9cm}}
+\caption{Conflictos surgidos en la sesión y su resolución}\\
+\toprule
+\textbf{N.\textordmasculine} & \textbf{Requisitos y roles} & \textbf{Posición de cada rol} & \textbf{Tipo de conflicto} & \textbf{Acuerdo: qué cede y qué gana cada rol} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{N.\textordmasculine} & \textbf{Requisitos y roles} & \textbf{Posición de cada rol} & \textbf{Tipo de conflicto} & \textbf{Acuerdo: qué cede y qué gana cada rol} \\
+\midrule
+\endhead
+1 & R-08 (aplicación móvil nativa). Gerente y desarrollador. & Gerente: quería la app nativa en esta versión para que el estudiante se inscriba desde el celular. \newline Desarrollador: son dos desarrollos (Android e iOS) y debe asegurar los 3000 usuarios del primer día dentro del plazo. & Estructural & Gerente: cede la app nativa en esta versión y gana inscribirse desde el celular con un sitio web adaptable. \newline Desarrollador: cede dejar la app sin fecha, pues asume el diseño adaptable y planificar la app para la segunda versión, y gana cumplir el plazo. \newline R-08 queda como Won't. \\
+\addlinespace
+2 & & & & \\
+\addlinespace
+3 & & & & \\
+\addlinespace
+4 & & & & \\
+\addlinespace
+\bottomrule
+\end{longtable}
+\endgroup
+% FIN: copiar hasta aquí
+
+\end{document}
