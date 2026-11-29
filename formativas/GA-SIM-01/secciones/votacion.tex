@@ -12,16 +12,16 @@ Para esta parte puntuamos cada requisito del 1 al 5 en valor de negocio ($V$), r
 \textbf{ID} & \textbf{V} & \textbf{R} & \textbf{E} & \textbf{P} & \textbf{Orden} & \textbf{Diferencia con MoSCoW y su explicación} \\
 \midrule
 \endhead
-R-01 & 5 & 4 & 3 & 4,1 & 2 &  \\
-R-02 & 5 & 3 & 2 & 3,5 & 5 &  \\
-R-03 & 4 & 2 & 3 & 3,1 & 8 &  \\
-R-04 & 5 & 4 & 4 & 4,4 & 1 &  \\
-R-05 & 4 & 4 & 4 & 4,0 & 3 &  \\
-R-06 & 5 & 2 & 2 & 3,2 & 7 &  \\
-R-07 & 5 & 1 & 2 & 2,9 & 9 &  \\
-R-08 & 3 & 2 & 1 & 2,1 & 10 &  \\
-R-09 & 3 & 4 & 3 & 3,3 & 6 &  \\
-R-10 & 5 & 3 & 3 & 3,8 & 4 &  \\
+R-01 & 5 & 4 & 3 & 4,1 & 2 & Queda segundo y coincide con su categoría Must, ya que quita el papel y las filas en secretaría con un esfuerzo manejable en web adaptable. \\
+R-02 & 5 & 3 & 2 & 3,5 & 5 & Aunque es Must, baja al quinto puesto debajo de R-05 porque programar la validación automática de mallas y cupos cuesta bastante esfuerzo. \\
+R-03 & 4 & 2 & 3 & 3,1 & 8 & Es Should, pero cae debajo de R-09 (Could) por el riesgo técnico y legal que da manejar pagos con tarjeta. \\
+R-04 & 5 & 4 & 4 & 4,4 & 1 & Coincide con Must y sale primero porque es una exigencia no negociable de auditoría y además es fácil de programar. \\
+R-05 & 4 & 4 & 4 & 4,0 & 3 & Siendo Should, sube al tercer puesto encima de varios Must (R-10 y R-02) porque agiliza las excepciones en secretaría sin tanto esfuerzo. \\
+R-06 & 5 & 2 & 2 & 3,2 & 7 & Es Must, pero saca puntaje bajo por lo difícil y riesgoso que es conectarse al sistema académico; igual entra porque R-01 y R-02 dependen de él. \\
+R-07 & 5 & 1 & 2 & 2,9 & 9 & Es Must, pero queda noveno por el riesgo altísimo de aguantar 3000 usuarios el primer día; se mantiene por ser crítico para arrancar. \\
+R-08 & 3 & 2 & 1 & 2,1 & 10 & Coincide con Won't y queda último porque hacer dos aplicaciones nativas (Android e iOS) exige el máximo esfuerzo y no entra en el plazo. \\
+R-09 & 3 & 4 & 3 & 3,3 & 6 & Es Could, pero supera a varios Must y Should (R-06, R-03 y R-07) solo porque sacar reportes es barato y tiene bajo riesgo. \\
+R-10 & 5 & 3 & 3 & 3,8 & 4 & Es Must, pero queda cuarto debajo de R-05 porque cifrar los datos y pedir el consentimiento lleva un riesgo y esfuerzo medios. \\
 \bottomrule
 \end{longtable}
 \endgroup
