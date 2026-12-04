@@ -183,9 +183,26 @@ El cronograma de la Tabla~\ref{tab:cronograma} ordena las actividades de la prá
 
 \section{Entrevistas}
 
-\subsection{Diseño y consentimiento informado}
+\subsection{Diseño y consentimiento informado}\label{sec:guion}
 
-\pendiente{Tipo de entrevista (estructurada o semiestructurada), guion y procedimiento de consentimiento informado.}
+Las tres entrevistas son semiestructuradas. Cada una sigue el mismo guion base, con repreguntas según el rol del entrevistado. Las preguntas se identifican como P1 a P12 para registrar la fuente de cada requisito en la tabla de trazabilidad.
+
+\begin{enumerate}[label=\textbf{P\arabic*.}, noitemsep]
+	\item ¿Cuál es su relación con el gimnasio universitario y desde cuándo?
+	\item ¿Con qué frecuencia y en qué situaciones interactúa con el gimnasio?
+	\item ¿Cómo se realiza actualmente, paso a paso, la planificación del entrenamiento?
+	\item ¿Cómo se realiza actualmente el seguimiento del progreso de cada usuario?
+	\item ¿Qué información se registra hoy, dónde y quién la consulta?
+	\item ¿Qué dificultades o demoras ha observado en estos procesos?
+	\item ¿Qué debería poder hacer un sistema como \sistema{} para su trabajo o su uso del gimnasio?
+	\item ¿Qué información necesitaría consultar y con qué frecuencia?
+	\item ¿Qué situaciones o errores no deberían ocurrir nunca?
+	\item ¿Qué condiciones de horario, equipos, conectividad o políticas de la UBU deben respetarse?
+	\item ¿Qué importancia tienen para usted la privacidad y el acceso a los datos personales de los usuarios?
+	\item ¿Qué aspecto no se ha preguntado y considera relevante, y a quién más convendría consultar?
+\end{enumerate}
+
+El procedimiento de consentimiento informado es el siguiente. Antes de la entrevista se entrega al participante el formato de consentimiento, que explica el propósito de la práctica, el uso académico de la información, la grabación de audio y el derecho a retirarse en cualquier momento. La grabación solo se realiza con aceptación expresa. El consentimiento firmado y el audio no se publican en el repositorio: se guardan en una carpeta institucional privada (cuenta @uteq.edu.ec) compartida con el docente, de acuerdo con la normativa de protección de datos personales \cite{lopdp2021}. En el repositorio se registra un manifiesto con el nombre de archivo, la fecha, la duración y la huella SHA-256 de cada evidencia.
 
 \subsection{Entrevistados}
 
@@ -198,34 +215,18 @@ El cronograma de la Tabla~\ref{tab:cronograma} ordena las actividades de la prá
 		\toprule
 		\rowcolor{uteqverde}\textcolor{white}{\textbf{Código}} & \textcolor{white}{\textbf{Rol}} & \textcolor{white}{\textbf{Fecha}} & \textcolor{white}{\textbf{Duración}} & \textcolor{white}{\textbf{Entrevistador}}\\
 		\midrule
-		E1 & \pendiente{Rol 1} & \pendiente{Fecha} & \pendiente{min} & \pendiente{Nombre}\\
-		E2 & \pendiente{Rol 2} & \pendiente{Fecha} & \pendiente{min} & \pendiente{Nombre}\\
-		E3 & \pendiente{Rol 3} & \pendiente{Fecha} & \pendiente{min} & \pendiente{Nombre}\\
+		E1 & Usuario del gimnasio & \pendiente{Fecha} & \pendiente{min} & \pendiente{Nombre}\\
+		E2 & Entrenador o instructor & \pendiente{Fecha} & \pendiente{min} & \pendiente{Nombre}\\
+		E3 & Responsable administrativo de la UBU & \pendiente{Fecha} & \pendiente{min} & \pendiente{Nombre}\\
 		\bottomrule
 	\end{tabularx}
 \end{table}
 
-\subsection{Transcripción y anonimización}
+\subsection{Transcripción y anonimización}\label{sec:transcripcion}
 
-\pendiente{Resumen de la transcripción anonimizada de cada entrevista y referencia a PE-U2/evidencias/.}
+Cada entrevista se transcribe de forma literal en un archivo propio, con marcas de tiempo en formato [mm:ss] al inicio de cada intervención. Las marcas permiten indicar el minuto exacto de origen de cada requisito. La anonimización reemplaza nombres, cargos identificables y lugares específicos por etiquetas como [ENTREVISTADO] o [UNIDAD], y los entrevistados se identifican solo con los códigos E1, E2 y E3. Las transcripciones anonimizadas se almacenan en \path{PE-U2/evidencias/}.
 
-\section{Segunda técnica}
-
-\subsection{Técnica aplicada}
-
-\pendiente{Cuestionario (n $\geq$ 15 respuestas reales) o taller de design thinking (al menos 4 participantes).}
-
-\subsection{Instrumento}
-
-\pendiente{Instrumento utilizado, estructura y forma de aplicación.}
-
-\subsection{Resultados}
-
-\pendiente{Resultados obtenidos, con referencia a PE-U2/datos/ y PE-U2/evidencias/.}
-
-\subsection{Evidencia}
-
-\pendiente{Descripción de la evidencia que respalda la aplicación de la técnica.}
+\pendiente{Resumen de la transcripción anonimizada de cada entrevista (E1, E2, E3), una vez realizadas.}
 
 \section{Consolidación de requisitos}
 
