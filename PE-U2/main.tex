@@ -1,0 +1,382 @@
+% PE-U2/main.tex
+% GA-SUM-03 (PE-U2): Practica experimental: elicitacion y analisis de requisitos
+% Compilacion: pdflatex main -> bibtex main -> pdflatex main -> pdflatex main
+
+\documentclass[11pt,a4paper]{article}
+
+% Paquetes
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage[scaled=0.92]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{float}
+\usepackage{url}
+\usepackage{setspace}
+\usepackage{fancyhdr}
+\usepackage{amssymb}
+\usepackage{makecell}
+\usepackage{seqsplit}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xltabular}
+
+\setstretch{1.1}
+\setlength{\parskip}{4pt}
+
+% Colores institucionales
+
+\definecolor{uteqverde}{HTML}{2C5F2D}
+\definecolor{uteqazul}{HTML}{1E4D8B}
+\definecolor{uteqoro}{HTML}{D4A017}
+\definecolor{rowgray}{HTML}{F2F4F2}
+
+\newcommand{\pendiente}[1]{\textcolor{red}{[#1]}}
+
+\newcommand{\figuraopcional}[3]{%
+	\IfFileExists{figuras/#1}
+	{\includegraphics[width=#2]{figuras/#1}}
+	{\fbox{\parbox{#2}{\centering\vspace{2cm}
+				\pendiente{#3}\vspace{2cm}}}}%
+}
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+% Fila de la tabla de trazabilidad (RQ-nn)
+\newcommand{\reqrow}[1]{RQ-#1 & \pendiente{Enunciado} & \pendiente{Tipo} & \pendiente{Fuente} & \pendiente{Ubicación}}
+
+% Encabezado y pie de página
+\pagestyle{fancy}
+\setlength{\headheight}{15pt}
+\fancyhf{}
+\lhead{UTEQ \textperiodcentered{} Ingeniería de Requerimientos (ISR-401)}
+\rhead{GA-SUM-03 \textperiodcentered{} PE-U2}
+\cfoot{\thepage}
+
+\begin{document}
+
+% Portada
+
+\begin{titlepage}
+	\centering
+	
+	{\large \textbf{UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO}}\\[0.3cm]
+	{\large Facultad de Ciencias de la Computación}\\
+	{\large Carrera de Software}\\[1.5cm]
+	
+	{\Large \textbf{INGENIERÍA DE REQUERIMIENTOS}}\\[0.5cm]
+	{\large ISR-401}\\[1.5cm]
+	
+	{\LARGE \textbf{GA-SUM-03 \textperiodcentered{} PE-U2}}\\[0.9cm]
+	
+	\rule{0.85\textwidth}{0.5pt}\\[0.5cm]
+	
+	{\large \textbf{Práctica experimental: elicitación y análisis de requisitos}}\\[0.3cm]
+	
+	{\normalsize Grupo: BFLM}\\
+	
+	\rule{0.85\textwidth}{0.5pt}\\[1.5cm]
+	
+	\begin{flushleft}
+		\textbf{Integrantes:}
+		\begin{itemize}[noitemsep,topsep=2pt]
+			\item Basurto Anchaguano Jordan Steven
+			\item Fuertes Calvo Landy Lorena
+			\item Llerena Abril Angelina Julexy
+			\item Monserrate Ochoa Erick Ariel
+		\end{itemize}
+		
+		\vspace{0.2cm}
+		
+		\textbf{Nivel:} Cuarto\\[0.4cm]
+		\textbf{Paralelo:} A\\[0.4cm]
+		\textbf{Docente:} Gleiston Cicerón Guerrero Ulloa, PhD\\[0.4cm]
+		\textbf{Modalidad:} Grupal (calificación individual)\\[0.4cm]
+		\textbf{Fecha límite de entrega:} Sábado 28 de noviembre de 2026, 23:59
+	\end{flushleft}
+	
+	\vfill
+	
+	{\large Quevedo -- Ecuador}\\
+	{\large 2026}
+	
+\end{titlepage}
+
+% Índices
+
+\tableofcontents
+\listoffigures
+\listoftables
+\newpage
+
+% ============================================================
+\section{Plan de elicitación}
+% ============================================================
+
+\subsection{Partes interesadas}
+
+\begin{table}[H]
+	\centering
+	\caption{Partes interesadas del caso de práctica.}
+	\label{tab:partes}
+	\rowcolors{2}{rowgray}{white}
+	\begin{tabularx}{\textwidth}{l Y Y Y}
+		\toprule
+		\rowcolor{uteqverde}\textcolor{white}{\textbf{Rol}} & \textcolor{white}{\textbf{Descripción}} & \textcolor{white}{\textbf{Interés en el sistema}} & \textcolor{white}{\textbf{Técnica asignada}}\\
+		\midrule
+		\pendiente{Rol 1} & \pendiente{Descripción} & \pendiente{Interés} & \pendiente{Técnica}\\
+		\pendiente{Rol 2} & \pendiente{Descripción} & \pendiente{Interés} & \pendiente{Técnica}\\
+		\pendiente{Rol 3} & \pendiente{Descripción} & \pendiente{Interés} & \pendiente{Técnica}\\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+\subsection{Técnicas e instrumentos}
+
+\pendiente{Técnicas seleccionadas, justificación según su método e instrumentos utilizados.}
+
+\subsection{Cronograma}
+
+\begin{table}[H]
+	\centering
+	\caption{Cronograma de elicitación.}
+	\label{tab:cronograma}
+	\rowcolors{2}{rowgray}{white}
+	\begin{tabularx}{\textwidth}{l Y Y}
+		\toprule
+		\rowcolor{uteqverde}\textcolor{white}{\textbf{Fecha}} & \textcolor{white}{\textbf{Actividad}} & \textcolor{white}{\textbf{Responsable}}\\
+		\midrule
+		\pendiente{Fecha} & \pendiente{Actividad} & \pendiente{Responsable}\\
+		\pendiente{Fecha} & \pendiente{Actividad} & \pendiente{Responsable}\\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+% ============================================================
+\section{Entrevistas}
+% ============================================================
+
+\subsection{Diseño y consentimiento informado}
+
+\pendiente{Tipo de entrevista (estructurada o semiestructurada), guion y procedimiento de consentimiento informado.}
+
+\subsection{Entrevistados}
+
+\begin{table}[H]
+	\centering
+	\caption{Entrevistas realizadas (anonimizadas).}
+	\label{tab:entrevistas}
+	\rowcolors{2}{rowgray}{white}
+	\begin{tabularx}{\textwidth}{l l l l Y}
+		\toprule
+		\rowcolor{uteqverde}\textcolor{white}{\textbf{Código}} & \textcolor{white}{\textbf{Rol}} & \textcolor{white}{\textbf{Fecha}} & \textcolor{white}{\textbf{Duración}} & \textcolor{white}{\textbf{Entrevistador}}\\
+		\midrule
+		E1 & \pendiente{Rol 1} & \pendiente{Fecha} & \pendiente{min} & \pendiente{Nombre}\\
+		E2 & \pendiente{Rol 2} & \pendiente{Fecha} & \pendiente{min} & \pendiente{Nombre}\\
+		E3 & \pendiente{Rol 3} & \pendiente{Fecha} & \pendiente{min} & \pendiente{Nombre}\\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+\subsection{Transcripción y anonimización}
+
+\pendiente{Resumen de la transcripción anonimizada de cada entrevista y referencia a PE-U2/evidencias/.}
+
+% ============================================================
+\section{Segunda técnica}
+% ============================================================
+
+\subsection{Técnica aplicada}
+
+\pendiente{Cuestionario (n $\geq$ 15 respuestas reales) o taller de design thinking (al menos 4 participantes).}
+
+\subsection{Instrumento}
+
+\pendiente{Instrumento utilizado, estructura y forma de aplicación.}
+
+\subsection{Resultados}
+
+\pendiente{Resultados obtenidos, con referencia a PE-U2/datos/ y PE-U2/evidencias/.}
+
+\subsection{Evidencia}
+
+\pendiente{Descripción de la evidencia que respalda la aplicación de la técnica.}
+
+% ============================================================
+\section{Consolidación de requisitos}
+% ============================================================
+
+\begin{xltabular}{\textwidth}{l Y l l l}
+	\caption{Tabla de trazabilidad de requisitos hacia la fuente.}
+	\label{tab:trazabilidad}\\
+	\toprule
+	\rowcolor{uteqverde}\textcolor{white}{\textbf{ID}} & \textcolor{white}{\textbf{Requisito}} & \textcolor{white}{\textbf{Tipo}} & \textcolor{white}{\textbf{Fuente}} & \textcolor{white}{\textbf{Entrevista / pregunta / minuto}}\\
+	\midrule
+	\endfirsthead
+	\toprule
+	\rowcolor{uteqverde}\textcolor{white}{\textbf{ID}} & \textcolor{white}{\textbf{Requisito}} & \textcolor{white}{\textbf{Tipo}} & \textcolor{white}{\textbf{Fuente}} & \textcolor{white}{\textbf{Entrevista / pregunta / minuto}}\\
+	\midrule
+	\endhead
+	\bottomrule
+	\endfoot
+	\rowcolors{2}{rowgray}{white}
+	\reqrow{01}\\
+	\reqrow{02}\\
+	\reqrow{03}\\
+	\reqrow{04}\\
+	\reqrow{05}\\
+	\reqrow{06}\\
+	\reqrow{07}\\
+	\reqrow{08}\\
+	\reqrow{09}\\
+	\reqrow{10}\\
+	\reqrow{11}\\
+	\reqrow{12}\\
+	\reqrow{13}\\
+	\reqrow{14}\\
+	\reqrow{15}\\
+	\reqrow{16}\\
+	\reqrow{17}\\
+	\reqrow{18}\\
+	\reqrow{19}\\
+	\reqrow{20}\\
+	\reqrow{21}\\
+	\reqrow{22}\\
+	\reqrow{23}\\
+	\reqrow{24}\\
+	\reqrow{25}\\
+\end{xltabular}
+
+% ============================================================
+\section{Clasificación y priorización}
+% ============================================================
+
+\subsection{Clasificación de requisitos}
+
+\pendiente{Criterio de clasificación y distribución de los requisitos por categoría.}
+
+\subsection{Priorización con MoSCoW}
+
+\begin{table}[H]
+	\centering
+	\caption{Priorización de requisitos con MoSCoW.}
+	\label{tab:moscow}
+	\rowcolors{2}{rowgray}{white}
+	\begin{tabularx}{\textwidth}{l l Y}
+		\toprule
+		\rowcolor{uteqverde}\textcolor{white}{\textbf{ID}} & \textcolor{white}{\textbf{Categoría}} & \textcolor{white}{\textbf{Justificación}}\\
+		\midrule
+		RQ-01 & \pendiente{Must / Should / Could / Won't} & \pendiente{Justificación}\\
+		RQ-02 & \pendiente{Must / Should / Could / Won't} & \pendiente{Justificación}\\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+\subsection{Análisis Kano}
+
+\pendiente{Cuestionario funcional--disfuncional aplicado a al menos 5 características, con referencia a los datos crudos en PE-U2/datos/.}
+
+\begin{table}[H]
+	\centering
+	\caption{Evaluación Kano de las características.}
+	\label{tab:kano}
+	\rowcolors{2}{rowgray}{white}
+	\begin{tabularx}{\textwidth}{l Y l l l}
+		\toprule
+		\rowcolor{uteqverde}\textcolor{white}{\textbf{N.°}} & \textcolor{white}{\textbf{Característica}} & \textcolor{white}{\textbf{Funcional}} & \textcolor{white}{\textbf{Disfuncional}} & \textcolor{white}{\textbf{Categoría Kano}}\\
+		\midrule
+		1 & \pendiente{Característica} & \pendiente{--} & \pendiente{--} & \pendiente{--}\\
+		2 & \pendiente{Característica} & \pendiente{--} & \pendiente{--} & \pendiente{--}\\
+		3 & \pendiente{Característica} & \pendiente{--} & \pendiente{--} & \pendiente{--}\\
+		4 & \pendiente{Característica} & \pendiente{--} & \pendiente{--} & \pendiente{--}\\
+		5 & \pendiente{Característica} & \pendiente{--} & \pendiente{--} & \pendiente{--}\\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+\subsection{Comparación entre MoSCoW y Kano}
+
+\begin{table}[H]
+	\centering
+	\caption{Comparación de los resultados de MoSCoW y Kano.}
+	\label{tab:comparacion}
+	\rowcolors{2}{rowgray}{white}
+	\begin{tabularx}{\textwidth}{Y l l l}
+		\toprule
+		\rowcolor{uteqverde}\textcolor{white}{\textbf{Característica}} & \textcolor{white}{\textbf{MoSCoW}} & \textcolor{white}{\textbf{Kano}} & \textcolor{white}{\textbf{¿Coinciden?}}\\
+		\midrule
+		\pendiente{Característica} & \pendiente{--} & \pendiente{--} & \pendiente{Sí / No}\\
+		\pendiente{Característica} & \pendiente{--} & \pendiente{--} & \pendiente{Sí / No}\\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+\pendiente{Análisis argumentado de coincidencias y diferencias entre ambos resultados.}
+
+% ============================================================
+\section{Modelo conceptual}
+% ============================================================
+
+\begin{figure}[H]
+	\centering
+	\figuraopcional{modelo-conceptual.pdf}{0.95\textwidth}{Diagrama de clases del dominio (al menos 8 clases, sin métodos)}
+	\caption{Diagrama de clases del dominio.}
+	\label{fig:clases}
+\end{figure}
+
+\pendiente{Descripción de las clases, atributos clave, asociaciones y multiplicidades. Fuente editable en PE-U2/modelos/.}
+
+% ============================================================
+\section{Negociación}
+% ============================================================
+
+\begin{table}[H]
+	\centering
+	\caption{Conflictos entre partes interesadas y estrategia de resolución.}
+	\label{tab:conflictos}
+	\rowcolors{2}{rowgray}{white}
+	\begin{tabularx}{\textwidth}{l Y Y l Y}
+		\toprule
+		\rowcolor{uteqverde}\textcolor{white}{\textbf{ID}} & \textcolor{white}{\textbf{Conflicto}} & \textcolor{white}{\textbf{Partes involucradas}} & \textcolor{white}{\textbf{Tipo}} & \textcolor{white}{\textbf{Estrategia de resolución aplicada}}\\
+		\midrule
+		C1 & \pendiente{Descripción} & \pendiente{Partes} & \pendiente{Datos / intereses / valores / relación / estructural} & \pendiente{Estrategia}\\
+		C2 & \pendiente{Descripción} & \pendiente{Partes} & \pendiente{Datos / intereses / valores / relación / estructural} & \pendiente{Estrategia}\\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+\pendiente{Desarrollo de cada conflicto: evidencia, clasificación y resultado de la resolución.}
+
+% ============================================================
+\section{Conclusiones}
+% ============================================================
+
+\subsection{Calidad de la información obtenida}
+
+\pendiente{Conclusión sobre la calidad de la información obtenida.}
+
+\subsection{Información por elicitar}
+
+\pendiente{Lo que falta por elicitar.}
+
+% ============================================================
+\section*{Declaración de uso de inteligencia artificial}
+\addcontentsline{toc}{section}{Declaración de uso de inteligencia artificial}
+% ============================================================
+
+\pendiente{Herramienta, versión, propósito y cómo se verificó lo obtenido; o declaración expresa de no uso.}
+
+% ============================================================
+% Referencias (estilo IEEE)
+% ============================================================
+
+\bibliographystyle{IEEEtran}
+\bibliography{referencias}
+
+\end{document}
