@@ -117,11 +117,11 @@
 \newpage
 
 \section{Plan de elicitación}
-La práctica aplica técnicas de elicitación al caso sistema Sistema de Gestión del Gimnasio Universitario, cuyo contexto organizacional corresponde \sistema{}. El plan toma como base la actividad formativa FORM-TL-02 y establece las partes interesadas, las técnicas, los instrumentos y el cronograma. Entre las principales causas de los problemas en ingeniería de requisitos se encuentran la comunicación deficiente con el cliente y los requisitos incompletos \cite{mendez2017}. Por esta razón, el plan prioriza el contacto directo con personas que desempeñan distintos roles y el registro de la fuente de cada requisito.
+La práctica aplica técnicas de elicitación al caso \sistema{}, orientado al Gimnasio Universitario de la Unidad de Bienestar Universitario (UBU) de la UTEQ. El plan toma como base la actividad formativa FORM-TL-02 y establece las partes interesadas, las técnicas, los instrumentos y el cronograma. Entre las principales causas de los problemas en ingeniería de requisitos se encuentran la comunicación deficiente con el cliente y los requisitos incompletos \cite{mendez2017}. Por esta razón, el plan prioriza el contacto directo con personas que desempeñan distintos roles y el registro de la fuente de cada requisito.
 
 \subsection{Partes interesadas}
 
-La Tabla~\ref{tab:partes} presenta los tres roles seleccionados para las entrevistas. Cada rol cumple una función distinta frente al sistema, de modo que sus necesidades no se limiten a la perspectiva de un solo grupo. Los usuarios constituyen además la población del cuestionario.
+La Tabla~\ref{tab:partes} presenta los tres roles seleccionados para las entrevistas. Cada rol cumple una función distinta frente al sistema, de modo que sus necesidades no se limiten a la perspectiva de un solo grupo. Los estudiantes usuarios constituyen además la población del cuestionario.
 
 \begin{table}[H]
 	\centering
@@ -132,25 +132,25 @@ La Tabla~\ref{tab:partes} presenta los tres roles seleccionados para las entrevi
 		\toprule
 		\rowcolor{uteqverde}\textcolor{white}{\textbf{Rol}} & \textcolor{white}{\textbf{Descripción}} & \textcolor{white}{\textbf{Interés en el sistema}} & \textcolor{white}{\textbf{Técnica asignada}}\\
 		\midrule
-		Usuario del gimnasio & Integrante de la comunidad universitaria (estudiante, docente o personal) que utiliza las instalaciones del gimnasio. & Contar con rutinas y seguimiento de su entrenamiento adecuados a su objetivo y disponibilidad. & Entrevista (E1) y cuestionario.\\
-		Entrenador o instructor & Persona que orienta a los usuarios en el uso de equipos y en la ejecución de ejercicios. & Planificar y supervisar el entrenamiento de los usuarios con menor esfuerzo manual. & Entrevista (E2).\\
-		Responsable administrativo de la UBU & Persona encargada de la gestión del gimnasio dentro de la Unidad de Bienestar Universitario. & Controlar el uso del servicio, los equipos y el cumplimiento de las políticas institucionales. & Entrevista (E3).\\
+		Estudiante usuario del gimnasio & Estudiante de la UTEQ que utiliza o podría utilizar el Gimnasio Universitario. & Disponer de una inscripción, unos horarios y una orientación de entrenamiento adecuados a su uso del servicio. & Entrevista (E1) y cuestionario.\\
+		Encargado del gimnasio & Persona que opera el gimnasio en el día a día: ingreso de usuarios, control del cupo y atención en sala. & Simplificar la inscripción, el control de asistencia y el manejo de los equipos. & Entrevista (E2).\\
+		Responsable del gimnasio en la UBU & Persona que supervisa el servicio dentro de la Unidad de Bienestar Universitario. & Validar el alcance, los objetivos y las restricciones del sistema, y definir las decisiones institucionales pendientes. & Entrevista (E3).\\
 		\bottomrule
 	\end{tabularx}
 \end{table}
 
 \subsection{Técnicas e instrumentos}
 
-Se seleccionan dos técnicas de interrogación \cite{pohl2025,buhne2026}:la entrevista semiestructurada y el cuestionario.
+Se seleccionan dos técnicas de interrogación \cite{pohl2025,buhne2026}: la entrevista semiestructurada y el cuestionario.
 
-La entrevista semiestructurada se aplica a los tres roles de la Tabla~\ref{tab:partes}. Su método combina un guion de preguntas fijas con repreguntas libres, lo que permite profundizar en el conocimiento que cada persona puede expresar sobre su trabajo o su uso del servicio y detectar diferencias entre los roles. El guion se presenta en la Sección.
+La entrevista semiestructurada se aplica a los tres roles de la Tabla~\ref{tab:partes}. Su método combina un guion de preguntas principales con repreguntas preparadas y libres, lo que permite profundizar en el conocimiento que cada persona puede expresar sobre su trabajo o su uso del servicio y detectar diferencias entre los roles. Cada rol cuenta con un guion propio, presentado en la Sección~\ref{sec:guion}.
 
-El cuestionario Kano se aplica a integrantes de la comunidad universitaria que usan o podrían usar el gimnasio. Su método consiste en formular a un número mayor de personas las mismas preguntas, en pares funcional y disfuncional, lo que permite clasificar cada característica y contrastar con una muestra más amplia lo hallado en las entrevistas. Una sola aplicación sirve así a la segunda técnica y al análisis Kano.
+El cuestionario Kano se aplica a estudiantes de la UTEQ que usan o podrían usar el gimnasio. Su método consiste en formular a un número mayor de personas las mismas preguntas, en pares funcional y disfuncional, lo que permite clasificar cada característica y contrastar con una muestra más amplia lo hallado en las entrevistas. Una sola aplicación sirve así a la segunda técnica y al análisis Kano.
 
 Los instrumentos del plan son:
 
 \begin{itemize}[noitemsep]
-	\item guion de entrevista semiestructurada (Sección~\ref{sec:guion}).
+	\item tres guiones de entrevista semiestructurada, uno por rol (Sección~\ref{sec:guion}).
 	\item formato de consentimiento informado (Sección~\ref{sec:guion}).
 	\item formato de transcripción con marcas de tiempo (Sección~\ref{sec:transcripcion}).
 	\item cuestionario Kano autoadministrado (Sección~\ref{sec:instrumento}).
@@ -439,7 +439,7 @@ La información obtenida mediante la entrevista (E1) y el cuestionario Kano apli
 
 \subsection{Información por elicitar}
 
-Falta por elicitar con mayor detalle los criterios formales de aforo máximo por franja horaria, las políticas de sanción o prioridad ante inasistencias en reservas y las reglas operativas específicas de la Unidad de Bienestar Universitario (UBU) para el uso de cada tipo de equipo. Asimismo, conviene profundizar en los perfiles de usuarios con necesidades particulares o rutinas médicas y validar con los responsables del servicio los tiempos de mantenimiento preventivo y los flujos de atención en horas pico.
+\pendiente{Lo que falta por elicitar.}
 
 \section*{Declaración de uso de inteligencia artificial}
 \addcontentsline{toc}{section}{Declaración de uso de inteligencia artificial}
