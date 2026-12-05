@@ -38,6 +38,7 @@
 \definecolor{rowgray}{HTML}{F2F4F2}
 
 \newcommand{\pendiente}[1]{\textcolor{red}{[#1]}}
+\newcommand{\sistema}{Sistema de Gestión del Gimnasio Universitario}
 
 \newcommand{\figuraopcional}[3]{%
 	\IfFileExists{figuras/#1}
@@ -116,7 +117,7 @@
 \newpage
 
 \section{Plan de elicitación}
-La práctica aplica técnicas de elicitación al caso sistema Sistema de Gestión del Gimnasio Universitario, cuyo contexto organizacional corresponde al gimnasio universitario de la Unidad de Bienestar Universitario (UBU) de la UTEQ. El plan toma como base la actividad formativa FORM-TL-02 y establece las partes interesadas, las técnicas, los instrumentos y el cronograma. Entre las principales causas de los problemas en ingeniería de requisitos se encuentran la comunicación deficiente con el cliente y los requisitos incompletos \cite{mendez2017}. Por esta razón, el plan prioriza el contacto directo con personas que desempeñan distintos roles y el registro de la fuente de cada requisito.
+La práctica aplica técnicas de elicitación al caso sistema Sistema de Gestión del Gimnasio Universitario, cuyo contexto organizacional corresponde \sistema{}. El plan toma como base la actividad formativa FORM-TL-02 y establece las partes interesadas, las técnicas, los instrumentos y el cronograma. Entre las principales causas de los problemas en ingeniería de requisitos se encuentran la comunicación deficiente con el cliente y los requisitos incompletos \cite{mendez2017}. Por esta razón, el plan prioriza el contacto directo con personas que desempeñan distintos roles y el registro de la fuente de cada requisito.
 
 \subsection{Partes interesadas}
 
@@ -261,7 +262,7 @@ Las cinco características son funcionalidades candidatas del sistema selecciona
 
 \subsection{Resultados}
 
-El cuestionario obtuvo 15 respuestas, todas de estudiantes (A1). De ellas, 3 (20\,\%) corresponden a personas que han utilizado el gimnasio universitario y 12 (80\,\%) a personas que no lo han utilizado (A2). Por esta razón, la mayoría de las respuestas expresa una expectativa sobre el sistema y no una experiencia de uso. Los resultados por característica se presentan en la Sección.
+El cuestionario obtuvo 15 respuestas, todas de estudiantes (A1). De ellas, 3 (20\,\%) corresponden a personas que han utilizado el gimnasio universitario y 12 (80\,\%) a personas que no lo han utilizado (A2). Por esta razón, la mayoría de las respuestas expresa una expectativa sobre el sistema y no una experiencia de uso. Los resultados por característica se presentan en la Sección~\ref{sec:kano}.
 
 \subsection{Evidencia}
 
@@ -333,24 +334,24 @@ La exportación de las 15 respuestas crudas se guarda sin modificaciones en \pat
 	\end{tabularx}
 \end{table}
 
-\subsection{Análisis Kano}
+\subsection{Análisis Kano}\label{sec:kano}
 
-\pendiente{Cuestionario funcional--disfuncional aplicado a al menos 5 características, con referencia a los datos crudos en PE-U2/datos/.}
+El análisis se aplica a las cinco características del cuestionario de la Sección~\ref{sec:instrumento}. Cada par de respuestas (funcional y disfuncional) se clasifica con la Tabla~\ref{tab:kano-eval}, y la categoría de cada característica es la que aparece con mayor frecuencia entre los 15 respondientes. Los datos crudos están en \path{PE-U2/datos/respuestas_kano.csv}.
 
 \begin{table}[H]
 	\centering
-	\caption{Evaluación Kano de las características.}
-	\label{tab:kano}
+	\caption[Tabla de evaluación Kano]{Tabla de evaluación Kano. M: obligatoria, O: unidimensional, A: atractiva, I: indiferente, R: inversa, Q: cuestionable.}
+	\label{tab:kano-eval}
 	\rowcolors{2}{rowgray}{white}
-	\begin{tabularx}{\textwidth}{l Y l l l}
+	\begin{tabularx}{\textwidth}{l Y Y Y Y Y}
 		\toprule
-		\rowcolor{uteqverde}\textcolor{white}{\textbf{N.°}} & \textcolor{white}{\textbf{Característica}} & \textcolor{white}{\textbf{Funcional}} & \textcolor{white}{\textbf{Disfuncional}} & \textcolor{white}{\textbf{Categoría Kano}}\\
+		\rowcolor{uteqverde}\textcolor{white}{\textbf{Funcional / Disfuncional}} & \textcolor{white}{\textbf{Me gusta}} & \textcolor{white}{\textbf{Lo espero así}} & \textcolor{white}{\textbf{Me es indiferente}} & \textcolor{white}{\textbf{Lo tolero}} & \textcolor{white}{\textbf{No me gusta}}\\
 		\midrule
-		1 & \pendiente{Característica} & \pendiente{--} & \pendiente{--} & \pendiente{--}\\
-		2 & \pendiente{Característica} & \pendiente{--} & \pendiente{--} & \pendiente{--}\\
-		3 & \pendiente{Característica} & \pendiente{--} & \pendiente{--} & \pendiente{--}\\
-		4 & \pendiente{Característica} & \pendiente{--} & \pendiente{--} & \pendiente{--}\\
-		5 & \pendiente{Característica} & \pendiente{--} & \pendiente{--} & \pendiente{--}\\
+		Me gusta & Q & A & A & A & O\\
+		Lo espero así & R & I & I & I & M\\
+		Me es indiferente & R & I & I & I & M\\
+		Lo tolero & R & I & I & I & M\\
+		No me gusta & R & R & R & R & Q\\
 		\bottomrule
 	\end{tabularx}
 \end{table}
