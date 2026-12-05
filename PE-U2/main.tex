@@ -232,42 +232,40 @@ Cada entrevista se transcribe de forma literal en un archivo propio, con marcas 
 
 \subsection{Técnica aplicada}
 
-La segunda técnica es el cuestionario, aplicado a usuarios del gimnasio universitario. La meta es obtener al menos 15 respuestas reales, y todas deben provenir de personas que usan o podrían usar el servicio.
-
-\pendiente{Número real de respuestas obtenidas, fechas y medio de aplicación.}
+La segunda técnica es el cuestionario autoadministrado en su variante Kano, que formula para cada característica una pregunta funcional y una disfuncional. Se aplicó mediante Google Forms a estudiantes de la UTEQ. Las 15 respuestas se registraron entre las 22:39 del 4 de diciembre de 2026 y las 00:09 del 5 de diciembre de 2026, con lo que se alcanzó la meta mínima de 15 respuestas reales.
 
 \subsection{Instrumento}\label{sec:instrumento}
 
-El cuestionario es autoadministrado y anónimo: no solicita nombre, correo ni teléfono. Inicia con una declaración de consentimiento y se organiza en las cuatro secciones de la Tabla~\ref{tab:cuestionario}.
+El cuestionario es anónimo: no solicita nombre, cédula, correo ni datos médicos. Inicia con una declaración de consentimiento y propósito académico, y se organiza en una sección de perfil y cinco características, según la Tabla~\ref{tab:cuestionario}. Cada característica incluye una pregunta funcional (KnF), que indaga cómo se sentiría la persona si el sistema la tuviera, y una disfuncional (KnD), que indaga cómo se sentiría si no la tuviera. Ambas comparten cinco opciones: me gusta, lo espero así, me es indiferente, lo tolero y no me gusta.
 
 \begin{table}[H]
 	\centering
-	\caption{Estructura del cuestionario.}
+	\caption{Estructura del cuestionario Kano.}
 	\label{tab:cuestionario}
 	\rowcolors{2}{rowgray}{white}
-	\begin{tabularx}{\textwidth}{l Y Y}
+	\begin{tabularx}{\textwidth}{l Y l Y}
 		\toprule
-		\rowcolor{uteqverde}\textcolor{white}{\textbf{Sección}} & \textcolor{white}{\textbf{Contenido}} & \textcolor{white}{\textbf{Tipo de pregunta}}\\
+		\rowcolor{uteqverde}\textcolor{white}{\textbf{Sección}} & \textcolor{white}{\textbf{Contenido}} & \textcolor{white}{\textbf{Preguntas}} & \textcolor{white}{\textbf{Tipo de pregunta}}\\
 		\midrule
-		A. Perfil & Rol universitario y frecuencia de uso del gimnasio. & Opción única.\\
-		B. Situación actual & Dificultades que el usuario encuentra al planificar y seguir su entrenamiento. & Escala de 1 a 5 y pregunta abierta.\\
-		C. Kano & Cinco características, cada una con una pregunta funcional (si el sistema la tiene) y una disfuncional (si no la tiene). & Cinco opciones: me gusta, lo espero, me es indiferente, lo tolero, no me gusta.\\
-		D. Cierre & Comentarios libres. & Pregunta abierta.\\
+		A. Perfil & Relación con la UTEQ y uso previo del gimnasio. & A1, A2 & Opción única.\\
+		B. Característica 1 & Consulta en línea de cupos por horario. & K1F, K1D & Cinco opciones Kano.\\
+		C. Característica 2 & Inscripción completa en línea. & K2F, K2D & Cinco opciones Kano.\\
+		D. Característica 3 & Reserva de cupo con anticipación. & K3F, K3D & Cinco opciones Kano.\\
+		E. Característica 4 & Aviso cuando se libera un cupo. & K4F, K4D & Cinco opciones Kano.\\
+		F. Característica 5 & Rutinas y guías de uso de las máquinas. & K5F, K5D & Cinco opciones Kano.\\
 		\bottomrule
 	\end{tabularx}
 \end{table}
 
-\pendiente{Redacción final de las preguntas de las secciones B y C. Las cinco características Kano se toman de los requisitos consolidados en las entrevistas.}
+Las cinco características son funcionalidades candidatas del sistema seleccionadas por el equipo.
 
 \subsection{Resultados}
 
-\pendiente{Resultados del cuestionario (perfil de los respondientes, dificultades más frecuentes), con referencia al CSV en PE-U2/datos/ y a PE-U2/evidencias/.}
+El cuestionario obtuvo 15 respuestas, todas de estudiantes (A1). De ellas, 3 (20\,\%) corresponden a personas que han utilizado el gimnasio universitario y 12 (80\,\%) a personas que no lo han utilizado (A2). Por esta razón, la mayoría de las respuestas expresa una expectativa sobre el sistema y no una experiencia de uso. Los resultados por característica se presentan en la Sección.
 
 \subsection{Evidencia}
 
-La evidencia del cuestionario consiste en la exportación anonimizada de las respuestas crudas en formato CSV, que se guarda en \path{PE-U2/datos/}, y en el registro de la aplicación en \path{PE-U2/evidencias/}, con su entrada en el manifiesto.
-
-\pendiente{Descripción de la evidencia real obtenida (capturas, exportación, fechas).}
+La exportación de las 15 respuestas crudas se guarda sin modificaciones en \path{PE-U2/datos/respuestas_kano.csv}. En \path{PE-U2/evidencias/} se guardan el formulario con todas sus preguntas (\path{instrumento-kano.pdf}) y el resumen de respuestas (\path{resumen-respuestas-kano.pdf}), ambos con su entrada en el manifiesto. El formulario no recoge nombre, correo ni teléfono, por lo que los archivos se publican sin datos personales.
 
 \section{Consolidación de requisitos}
 
