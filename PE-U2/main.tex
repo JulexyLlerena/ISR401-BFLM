@@ -121,7 +121,7 @@
 
 La práctica aplica técnicas de elicitación al caso \sistema{}, orientado al Gimnasio Universitario de la Unidad de Bienestar Universitario (UBU) de la UTEQ. El plan parte de la actividad formativa FORM-TL-02 y define las partes interesadas, las técnicas, los instrumentos y el cronograma. Entre las principales causas de los problemas en ingeniería de requisitos están la comunicación deficiente con el cliente y los requisitos incompletos \cite{mendez2017}. Por ello, el plan prioriza el contacto directo con personas reales y el registro de la fuente de cada requisito.
 
-La guía de la actividad prevé entrevistas a tres roles distintos del dominio. Se entrevistó al encargado operativo del gimnasio (E1) y a dos estudiantes usuarios (E2 y E3), y el cuestionario Kano se aplicó a estudiantes. Durante el periodo de la práctica no fue posible comunicarse con la responsable del gimnasio en la UBU. Esta desviación respecto de la guía se declara de forma expresa: las necesidades de ese rol quedan pendientes de elicitar (Sección~\ref{sec:conclusiones}).
+La guía de la actividad prevé entrevistas a tres roles distintos del dominio. Durante el periodo de la práctica se entrevistó al encargado operativo del gimnasio (E1) y a dos estudiantes usuarios (E2 y E3). No fue posible comunicarse con la responsable del gimnasio en la UBU, por lo que ese rol queda sin cubrir. El cuestionario Kano se aplica a estudiantes. Esta desviación respecto de la guía se declara de forma expresa: la práctica cubre dos de los tres roles previstos y las necesidades y restricciones de la UBU quedan pendientes de elicitar (Sección~\ref{sec:conclusiones}).
 
 \subsection{Partes interesadas}
 
@@ -138,8 +138,8 @@ La Tabla~\ref{tab:partes} presenta los roles identificados y el estado de su par
 		\toprule
 		\rowcolor{uteqverde}\textcolor{white}{\textbf{Rol}} & \textcolor{white}{\textbf{Descripción}} & \textcolor{white}{\textbf{Interés en el sistema}} & \textcolor{white}{\textbf{Técnica y estado}}\\
 		\midrule
-		Estudiante usuario del gimnasio & Estudiante de la UTEQ que utiliza o podría utilizar el Gimnasio Universitario. & Disponer de una inscripción, unos horarios y una orientación de entrenamiento adecuados a su uso del servicio. & Entrevistas E1, E2 y E3, cuestionario Kano (realizado).\\
-		Encargado del gimnasio & Persona que opera el gimnasio en el día a día: ingreso de usuarios, control del cupo y atención en sala. & Simplificar la inscripción, el control de asistencia y el manejo de los equipos. & No se logró contacto en el periodo de la práctica, pendiente.\\
+		Estudiante usuario del gimnasio & Estudiante de la UTEQ que utiliza o podría utilizar el Gimnasio Universitario. & Disponer de una inscripción, unos horarios y una orientación de entrenamiento adecuados a su uso del servicio. & Entrevistas E2 y E3 y cuestionario Kano (realizados).\\
+		Encargado del gimnasio & Persona que opera el gimnasio en el día a día: ingreso de usuarios, control del cupo y atención en sala. & Simplificar la inscripción, el control de asistencia y el manejo de los equipos. & Entrevista E1 (realizada).\\
 		Responsable del gimnasio en la UBU & Persona que supervisa el servicio dentro de la Unidad de Bienestar Universitario. & Validar el alcance, los objetivos y las restricciones del sistema, y definir las decisiones institucionales pendientes. & No se logró contacto en el periodo de la práctica, pendiente.\\
 		\bottomrule
 	\end{tabularx}
@@ -149,7 +149,7 @@ La Tabla~\ref{tab:partes} presenta los roles identificados y el estado de su par
 
 Se seleccionan dos técnicas de interrogación \cite{pohl2025,buhne2026}: la entrevista semiestructurada y el cuestionario.
 
-La entrevista semiestructurada se aplica a tres estudiantes usuarios. Combina un guion de preguntas principales con repreguntas preparadas y libres, lo que permite profundizar en el conocimiento que cada persona puede expresar sobre su uso del servicio. El guion se presenta en la Sección~\ref{sec:guion}.
+La entrevista semiestructurada se aplica a tres personas: el encargado operativo del gimnasio y dos estudiantes usuarios. Combina un guion de preguntas principales con repreguntas preparadas y libres, lo que permite profundizar en el conocimiento que cada persona puede expresar sobre su relación con el servicio. El guion se presenta en la Sección~\ref{sec:guion}.
 
 El cuestionario Kano se dirige a estudiantes de la UTEQ que usan o podrían usar el gimnasio. Consiste en formular a un número mayor de personas las mismas preguntas en pares funcional y disfuncional, lo que permite clasificar cada característica y contrastar con una muestra más amplia lo hallado en las entrevistas. Una sola aplicación sirve, por tanto, a la segunda técnica y al análisis Kano.
 
@@ -157,11 +157,13 @@ Los instrumentos del plan son:
 
 % Lista de instrumentos
 \begin{itemize}[noitemsep]
-	\item guion de entrevista semiestructurada para estudiantes usuarios (Sección~\ref{sec:guion}).
+	\item guiones de entrevista semiestructurada para el encargado operativo y para estudiantes usuarios (Sección~\ref{sec:guion}).
 	\item formato de consentimiento informado (Sección~\ref{sec:guion}).
-	\item formato de transcripción con marcas de tiempo (Sección~\ref{sec:transcripcion}).
+	\item formato de transcripción con preguntas numeradas (Sección~\ref{sec:transcripcion}).
 	\item cuestionario Kano autoadministrado (Sección~\ref{sec:instrumento}).
 \end{itemize}
+
+La Tabla~\ref{tab:cronograma} resume las fechas y los responsables de cada actividad.
 
 \begin{table}[H]
 	\centering
@@ -172,11 +174,11 @@ Los instrumentos del plan son:
 		\toprule
 		\rowcolor{uteqverde}\textcolor{white}{\textbf{Fecha}} & \textcolor{white}{\textbf{Actividad}} & \textcolor{white}{\textbf{Responsable}}\\
 		\midrule
-		04/12/2026 & Contacto con el primer estudiante entrevistado y firma del consentimiento informado. & Fuertes Calvo Landy Lorena\\
+		04/12/2026 & Contacto con el estudiante entrevistado en E2 y firma del consentimiento informado. & Fuertes Calvo Landy Lorena\\
 		04/12/2026 & Ajuste del plan de elicitación y preparación de instrumentos. & Llerena Abril Angelina Julexy\\
-		04/12/2026 & Entrevista semiestructurada E1, transcripción y anonimización. & Fuertes Calvo Landy Lorena\\
+		04/12/2026 & Entrevista semiestructurada E2, transcripción y anonimización. & Fuertes Calvo Landy Lorena\\
 		04/12/2026 -- 05/12/2026 & Aplicación del cuestionario Kano (n = 15). & Llerena Abril Angelina Julexy\\
-		05/12/2026 & Entrevista semiestructurada E2, transcripción y anonimización. & Fuertes Calvo Landy Lorena\\
+		05/12/2026 & Entrevista semiestructurada E1 (encargado operativo), transcripción y anonimización. & Fuertes Calvo Landy Lorena\\
 		05/12/2026 & Entrevista semiestructurada E3, transcripción y anonimización. & Llerena Abril Angelina Julexy\\
 		05/12/2026 & Consolidación de requisitos y tabla de trazabilidad. & Fuertes Calvo Landy Lorena y Llerena Abril Angelina Julexy\\
 		05/12/2026 & Clasificación, priorización MoSCoW y análisis Kano. & Llerena Abril Angelina Julexy y Fuertes Calvo Landy Lorena\\
@@ -457,7 +459,7 @@ Solo una respuesta fue inversa (R) y ninguna fue cuestionable (Q). La clasificac
 
 La información obtenida mediante la entrevista (E1) y el cuestionario Kano aplicado a los estudiantes aporta una base clara y pertinente sobre las necesidades reales del servicio del gimnasio universitario, especialmente en torno a la gestión de horarios, control de aforo, reservas y guía de uso de equipos. Sin embargo, su alcance presenta limitaciones propias de una primera etapa exploratoria y de participación parcial del grupo, por lo que requiere contrastarse con validaciones operativas adicionales y criterios administrativos formales de la Unidad de Bienestar Universitario (UBU) antes de fijar requisitos definitivos.
 
-\subsection{Información por elicitar} \label{sec:conclusiones.}
+\subsection{Información por elicitar} \label{sec:conclusiones}
 
 Queda pendiente elicitar con mayor profundidad los procedimientos operativos diarios con el \textbf{encargado o instructor del gimnasio (E2)}---como el manejo de excepciones de aforo, la verificación de firmas/fichas y el mantenimiento preventivo de máquinas---así como las políticas institucionales, normativas y restricciones formales con el \textbf{responsable de la UBU (E3)}. Asimismo, conviene ampliar la muestra del cuestionario a más usuarios activos del gimnasio y a otros estamentos universitarios para validar con mayor representatividad las funcionalidades identificadas.
 \section*{Declaración de uso de inteligencia artificial}
