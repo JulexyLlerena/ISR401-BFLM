@@ -132,8 +132,8 @@ La Tabla~\ref{tab:partes} presenta los tres roles seleccionados para las entrevi
 		\toprule
 		\rowcolor{uteqverde}\textcolor{white}{\textbf{Rol}} & \textcolor{white}{\textbf{Descripción}} & \textcolor{white}{\textbf{Interés en el sistema}} & \textcolor{white}{\textbf{Técnica asignada}}\\
 		\midrule
-		Estudiante usuario del gimnasio & Estudiante de la UTEQ que utiliza o podría utilizar el Gimnasio Universitario. & Disponer de una inscripción, unos horarios y una orientación de entrenamiento adecuados a su uso del servicio. & Entrevista (E1) y cuestionario.\\
-		Encargado del gimnasio & Persona que opera el gimnasio en el día a día: ingreso de usuarios, control del cupo y atención en sala. & Simplificar la inscripción, el control de asistencia y el manejo de los equipos. & Entrevista (E2).\\
+		Encargado del gimnasio & Persona que opera el gimnasio en el día a día: ingreso de usuarios, control del cupo y atención en sala. & Simplificar la inscripción, el control de asistencia y el manejo de los equipos. & Entrevista (E1).\\
+		Estudiante usuario del gimnasio & Estudiante de la UTEQ que utiliza o podría utilizar el Gimnasio Universitario. & Disponer de una inscripción, unos horarios y una orientación de entrenamiento adecuados a su uso del servicio. & Entrevista (E2) y cuestionario.\\
 		Responsable del gimnasio en la UBU & Persona que supervisa el servicio dentro de la Unidad de Bienestar Universitario. & Validar el alcance, los objetivos y las restricciones del sistema, y definir las decisiones institucionales pendientes. & Entrevista (E3).\\
 		\bottomrule
 	\end{tabularx}
@@ -182,52 +182,66 @@ El cronograma de la Tabla~\ref{tab:cronograma} ordena las actividades de la prá
 	\end{tabularx}
 \end{table}
 
+
 \section{Entrevistas}
 
 \subsection{Diseño y consentimiento informado}\label{sec:guion}
 
-Las tres entrevistas son semiestructuradas. Cada una sigue el mismo guion base, con repreguntas según el rol del entrevistado. Las preguntas se identifican como P1 a P12 para registrar la fuente de cada requisito en la tabla de trazabilidad.
+Las tres entrevistas son semiestructuradas y cada una cuenta con un guion propio, adaptado al rol del entrevistado (Tabla~\ref{tab:guiones}). Cada guion se compone de una apertura, bloques temáticos de preguntas principales con repreguntas preparadas y un cierre. Las preguntas principales se numeran P1, P2, \ldots{} dentro de cada guion; en la tabla de trazabilidad se identifican con el código de la entrevista, por ejemplo E2-P5. En cada sesión participan dos integrantes del equipo: uno conduce la entrevista y otro toma notas. Los guiones completos se conservan en \path{PE-U2/evidencias/guiones/}.
 
-\begin{enumerate}[label=\textbf{P\arabic*.}, noitemsep]
-	\item ¿Cuál es su relación con el gimnasio universitario y desde cuándo?
-	\item ¿Con qué frecuencia y en qué situaciones interactúa con el gimnasio?
-	\item ¿Cómo se realiza actualmente, paso a paso, la planificación del entrenamiento?
-	\item ¿Cómo se realiza actualmente el seguimiento del progreso de cada usuario?
-	\item ¿Qué información se registra hoy, dónde y quién la consulta?
-	\item ¿Qué dificultades o demoras ha observado en estos procesos?
-	\item ¿Qué debería poder hacer un sistema como \sistema{} para su trabajo o su uso del gimnasio?
-	\item ¿Qué información necesitaría consultar y con qué frecuencia?
-	\item ¿Qué situaciones o errores no deberían ocurrir nunca?
-	\item ¿Qué condiciones de horario, equipos, conectividad o políticas de la UBU deben respetarse?
-	\item ¿Qué importancia tienen para usted la privacidad y el acceso a los datos personales de los usuarios?
-	\item ¿Qué aspecto no se ha preguntado y considera relevante, y a quién más convendría consultar?
-\end{enumerate}
+\begin{table}[H]
+	\centering
+	\caption{Guiones de entrevista por rol.}
+	\label{tab:guiones}
+	\rowcolors{2}{rowgray}{white}
+	\begin{tabularx}{\textwidth}{l Y Y l l}
+		\toprule
+		\rowcolor{uteqverde}\textcolor{white}{\textbf{Código}} & \textcolor{white}{\textbf{Rol}} & \textcolor{white}{\textbf{Objetivo}} & \textcolor{white}{\textbf{Preguntas}} & \textcolor{white}{\textbf{Duración estimada}}\\
+		\midrule
+		E1 & Estudiante usuario del gimnasio & Conocer la experiencia con la inscripción, los horarios y cupos, la permanencia en sala y la obtención de la rutina. & 17 & 30 a 35 min\\
+		E2 & Encargado del gimnasio & Conocer el proceso actual de inscripción, asignación de horarios, control de asistencia, registro de información de salud y manejo de equipos. & 16 & 45 min\\
+		E3 & Responsable del gimnasio en la UBU & Validar la visión, el alcance, los objetivos de negocio y las restricciones, y definir las decisiones institucionales pendientes. & 21 & 40 min\\
+		\bottomrule
+	\end{tabularx}
+\end{table}
 
-El procedimiento de consentimiento informado es el siguiente. Antes de la entrevista se entrega al participante el formato de consentimiento, que explica el propósito de la práctica, el uso académico de la información, la grabación de audio y el derecho a retirarse en cualquier momento. La grabación solo se realiza con aceptación expresa. El consentimiento firmado y el audio no se publican en el repositorio: se guardan en una carpeta institucional privada (cuenta @uteq.edu.ec) compartida con el docente, de acuerdo con la normativa de protección de datos personales \cite{lopdp2021}. En el repositorio se registra un manifiesto con el nombre de archivo, la fecha, la duración y la huella SHA-256 de cada evidencia.
+Los bloques temáticos de cada guion son los siguientes:
 
-\subsection{Entrevistados}
+\begin{itemize}[noitemsep]
+	\item \textbf{E1:} contexto y perfil (P1); inscripción (P2--P3); horarios, cupos y permanencia (P4--P7); rutinas y orientación (P8--P10); uso de un sistema digital (P11--P14); cierre y prioridades (P15--P17).
+	\item \textbf{E2:} contexto y rol (P1); proceso de inscripción (P2--P4); horarios, cupos y control de asistencia (P5--P8); salud, lesiones y rutinas (P9--P12); cierre, prioridades y viabilidad (P13--P16).
+	\item \textbf{E3:} contexto y rol (P1--P2); funcionamiento actual y problemas (P3--P5); alcance y usuarios (P6--P8); rutinas y responsabilidad (P9--P11); datos, integración y recursos (P12--P14); validación de objetivos y piloto (P15--P17); cierre y seguimiento (P18--P21).
+\end{itemize}
+
+La apertura de los guiones incluye la presentación del equipo y del propósito de la entrevista, la lectura y firma del consentimiento informado, la solicitud de permiso para grabar y la indicación de la duración aproximada y de que el participante puede omitir cualquier pregunta. En E1 se aclara además que no se preguntará por lesiones, diagnósticos ni otros datos de salud. El cierre incluye un resumen de lo entendido con validación del entrevistado, el agradecimiento y el acuerdo sobre el siguiente contacto.
+
+El procedimiento de consentimiento informado es el siguiente. Antes de la entrevista se entrega al participante el formato de consentimiento, que explica el propósito de la práctica, el uso académico de la información, la grabación de audio y el derecho a retirarse en cualquier momento. La grabación solo se realiza con aceptación expresa. El consentimiento firmado y el audio no se publican en el repositorio: se guardan en una carpeta institucional privada (cuenta @uteq.edu.ec) compartida con el docente, de acuerdo con la normativa de protección de datos personales \cite{lopdp2021}. En el repositorio se registra, en \path{PE-U2/evidencias/MANIFIESTO.md}, el nombre de archivo, la fecha, la duración y la huella SHA-256 de cada evidencia.
+
+\subsection{Entrevistas realizadas}
 
 \begin{table}[H]
 	\centering
 	\caption{Entrevistas realizadas (anonimizadas).}
 	\label{tab:entrevistas}
+	\small
 	\rowcolors{2}{rowgray}{white}
-	\begin{tabularx}{\textwidth}{l l l l Y}
+	\begin{tabularx}{\textwidth}{l l Y l l Y Y}
 		\toprule
-		\rowcolor{uteqverde}\textcolor{white}{\textbf{Código}} & \textcolor{white}{\textbf{Rol}} & \textcolor{white}{\textbf{Fecha}} & \textcolor{white}{\textbf{Duración}} & \textcolor{white}{\textbf{Entrevistador}}\\
+		\rowcolor{uteqverde}\textcolor{white}{\textbf{Código}} & \textcolor{white}{\textbf{Código del proyecto}} & \textcolor{white}{\textbf{Rol}} & \textcolor{white}{\textbf{Fecha}} & \textcolor{white}{\textbf{Duración}} & \textcolor{white}{\textbf{Conduce}} & \textcolor{white}{\textbf{Toma notas}}\\
 		\midrule
-		E1 & Usuario del gimnasio & \pendiente{Fecha} & \pendiente{min} & \pendiente{Nombre}\\
-		E2 & Entrenador o instructor & \pendiente{Fecha} & \pendiente{min} & \pendiente{Nombre}\\
-		E3 & Responsable administrativo de la UBU & \pendiente{Fecha} & \pendiente{min} & \pendiente{Nombre}\\
+		E1 & UTEQFIT-P02 & Estudiante usuario del gimnasio & \pendiente{Fecha} & \pendiente{min} & \pendiente{Nombre} & \pendiente{Nombre}\\
+		E2 & UTEQFIT-P01 & Encargado del gimnasio & \pendiente{Fecha} & \pendiente{min} & \pendiente{Nombre} & \pendiente{Nombre}\\
+		E3 & UTEQFIT-P03 & Responsable del gimnasio en la UBU & \pendiente{Fecha} & \pendiente{min} & \pendiente{Nombre} & \pendiente{Nombre}\\
 		\bottomrule
 	\end{tabularx}
 \end{table}
 
 \subsection{Transcripción y anonimización}\label{sec:transcripcion}
 
-Cada entrevista se transcribe de forma literal en un archivo propio, con marcas de tiempo en formato [mm:ss] al inicio de cada intervención. Las marcas permiten indicar el minuto exacto de origen de cada requisito. La anonimización reemplaza nombres, cargos identificables y lugares específicos por etiquetas como [ENTREVISTADO] o [UNIDAD], y los entrevistados se identifican solo con los códigos E1, E2 y E3. Las transcripciones anonimizadas se almacenan en \path{PE-U2/evidencias/}.
+Cada entrevista se transcribe de forma literal en un archivo propio, con marcas de tiempo en formato [mm:ss] al inicio de cada intervención. Las marcas permiten indicar el minuto exacto de origen de cada requisito. La anonimización reemplaza nombres, datos de contacto y referencias a personas concretas por etiquetas como [ENTREVISTADO] o [UNIDAD]. Los entrevistados se identifican solo con los códigos E1, E2 y E3, y del cargo solo se conserva el rol genérico de la Tabla~\ref{tab:entrevistas}. Las transcripciones anonimizadas se almacenan en \path{PE-U2/evidencias/}.
 
 \pendiente{Resumen de la transcripción anonimizada de cada entrevista (E1, E2, E3), una vez realizadas.}
+
 
 \section{Segunda técnica}
 
@@ -444,7 +458,7 @@ La información obtenida mediante la entrevista (E1) y el cuestionario Kano apli
 \section*{Declaración de uso de inteligencia artificial}
 \addcontentsline{toc}{section}{Declaración de uso de inteligencia artificial}
 
-No se emplearon herramientas de inteligencia artificial para la generación del contenido ni de los resultados presentados en este documento; toda la redacción, el análisis de la información obtenida y la estructuración técnica fueron elaborados y revisados directamente.
+\pendiente{Herramienta, versión, propósito y cómo se verificó lo obtenido; o declaración expresa de no uso.}
 
 % Referencias (estilo IEEE)
 
