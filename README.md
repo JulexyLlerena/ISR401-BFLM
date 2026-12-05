@@ -6,9 +6,9 @@ Repositorio para organizar tareas grupales
 Práctica experimental de elicitación y análisis de requisitos de ISR-401
 (Unidad 2), caso Sistema de Gestión del Gimnasio Universitario. Grupo BFLM.
 
-**Plazo:** el cierre original era el sábado 28 de noviembre de 2026 a las
-23:59. La actividad se extendió hasta el sábado 5 de diciembre de 2026 a las
-23:59. Se evalúa el contenido del repositorio hasta ese momento.
+**Plazo:** el cierre original era el sábado 05 de diciembre de 2026 a las
+0:00. La actividad se extendió hasta el sábado 5 de diciembre de 2026 a las
+23:59.
 
 - Carpeta: `PE-U2/`
 - Archivo principal: `PE-U2/main.tex`
