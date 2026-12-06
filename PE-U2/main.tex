@@ -183,6 +183,8 @@ Los instrumentos del plan son:
 		05/12/2026 & Clasificación, priorización MoSCoW y análisis Kano. & Llerena Abril Angelina Julexy y Fuertes Calvo Landy Lorena\\
 		05/12/2026 & Modelo conceptual y negociación de conflictos. & Fuertes Calvo Landy Lorena y Llerena Abril Angelina Julexy\\
 		05/12/2026 & Conclusiones, README, manifiesto y compilación del PDF. & Fuertes Calvo Landy Lorena y Llerena Abril Angelina Julexy\\
+		% AGREGAR AQUI las filas de Basurto Anchaguano Jordan Steven y Monserrate Ochoa Erick Ariel
+		% con lo que realmente hicieron, en el formato: fecha & actividad & responsable\\
 		\bottomrule
 	\end{tabularx}
 \end{table}
@@ -285,7 +287,7 @@ La exportación de las 15 respuestas crudas se guarda sin modificaciones en \pat
 
 \section{Consolidación de requisitos}
 
-La Tabla~\ref{tab:trazabilidad} consolida 25 requisitos obtenidos de las dos entrevistas y del cuestionario Kano. Cada requisito se redacta con un único enunciado verificable y se enlaza con su fuente \cite{wiegers2013}. El tipo se clasifica como funcional, no funcional o restricción \cite{swebok2024}. La ubicación indica el código de la entrevista y el número de pregunta de la transcripción (por ejemplo, E3-P08) o el par de preguntas del cuestionario (por ejemplo, K2F y K2D). Las transcripciones no tienen marca de tiempo, por eso se cita la pregunta y no el minuto.
+La Tabla~\ref{tab:trazabilidad} consolida 25 requisitos obtenidos de las dos entrevistas y del cuestionario Kano. Cada requisito se redacta con un único enunciado verificable y se enlaza con su fuente \cite{wiegers2013}. El tipo se clasifica como funcional, no funcional o restricción \cite{swebok2024}. La ubicación indica el código de la entrevista y el número de pregunta de la transcripción (por ejemplo, E3-P08) o el par de preguntas del cuestionario (por ejemplo, K2F y K2D). Las transcripciones no tienen marca de tiempo, por eso se cita la pregunta y no el minuto. Los valores numéricos de RQ-11 (un minuto) y RQ-13 (diez minutos) son metas propuestas por el equipo a partir de lo descrito en E3-P13 y E3-P16, y deben validarse con el encargado y la responsable de la UBU.
 
 {\small
 \begin{xltabular}{\textwidth}{l Y l Y Y}
@@ -317,13 +319,13 @@ La Tabla~\ref{tab:trazabilidad} consolida 25 requisitos obtenidos de las dos ent
 	RQ-13 & El sistema deberá avisar al estudiante 10 minutos antes de que termine su turno. & Funcional & Entrevistas & E3-P30, E3-P16, E2-P14\\
 	RQ-14 & El sistema deberá mostrar al encargado la lista de estudiantes que exceden el tiempo de su turno. & Funcional & Entrevistas & E2-P13, E3-P15\\
 	RQ-15 & La duración máxima de cada turno deberá ser de una hora. & Restricción & Entrevista & E2-P10, E2-P13\\
-	RQ-16 & El sistema deberá mostrar al encargado el estado de ocupación del gimnasio de forma rápida y sencilla. & Funcional & Entrevista & E3-P32\\
-	RQ-17 & El sistema deberá ofrecer una alternativa de registro que permita seguir operando cuando falle la conexión a internet. & No funcional & Entrevistas & E3-P32, E2-P20\\
-	RQ-18 & El sistema deberá poder usarse desde un teléfono celular. & No funcional & Entrevistas & E3-P25, E2-P19\\
-	RQ-19 & El sistema deberá enviar los avisos como notificación en la aplicación y, de forma alternativa, por correo institucional. & Funcional & Entrevista & E3-P30\\
+	RQ-16 & El sistema deberá mostrar al encargado, en una sola pantalla, el número de estudiantes que están dentro del gimnasio y los cupos libres de la franja actual. & Funcional & Entrevista & E3-P32\\
+	RQ-17 & El sistema deberá permitir registrar de forma manual las entradas y salidas ocurridas sin conexión a internet y cargarlas después en el sistema. & No funcional & Entrevistas & E3-P32, E2-P20\\
+	RQ-18 & El sistema deberá permitir consultar los cupos y reservar un turno desde un teléfono celular. & No funcional & Entrevistas & E3-P25, E2-P19\\
+	RQ-19 & El sistema deberá enviar los avisos al estudiante como notificación en la aplicación. & Funcional & Entrevista & E3-P30\\
 	RQ-20 & El sistema deberá sugerir una rutina inicial para principiantes según el objetivo y los días de asistencia del estudiante. & Funcional & Entrevista y cuestionario Kano & E3-P22, E3-P26, K5F, K5D\\
-	RQ-21 & Una persona responsable deberá revisar cada rutina sugerida, y la rutina deberá mostrar el nombre o cargo de quien la revisó y la fecha de revisión. & Restricción & Entrevista & E3-P26, E3-P27, E3-P34\\
-	RQ-22 & La rutina deberá indicar los ejercicios, el número de series y repeticiones y el descanso entre series. & Funcional & Entrevista & E3-P26\\
+	RQ-21 & Una persona responsable deberá revisar cada rutina sugerida antes de que se muestre al estudiante. & Restricción & Entrevista & E3-P26, E3-P27, E3-P34\\
+	RQ-22 & La rutina sugerida deberá incluir, para cada ejercicio, las series, las repeticiones y el descanso. & Funcional & Entrevista & E3-P26\\
 	RQ-23 & El sistema deberá mostrar videos o indicaciones cortas sobre el uso de cada máquina. & Funcional & Entrevistas y cuestionario Kano & E3-P22, E3-P20, E2-P18, K5F, K5D\\
 	RQ-24 & El sistema deberá proteger los datos personales del estudiante contra accesos no autorizados. & No funcional & Entrevista & E3-P29\\
 	RQ-25 & El sistema deberá solicitar para la inscripción solo nombre, cédula, carrera, nivel y correo institucional. & Restricción & Entrevista & E3-P28\\
@@ -359,7 +361,7 @@ La Tabla~\ref{tab:clasificacion-tipo} presenta la distribución por tipo.
 	\end{tabularx}
 \end{table}
 
-Predominan los requisitos funcionales, con 18 de 25. Esto responde a que las preguntas de las entrevistas se centraron en lo que los estudiantes hacen en el gimnasio, como inscribirse, consultar cupos, ingresar y entrenar. Los cuatro requisitos no funcionales corresponden a rendimiento (RQ-11, registro de ingreso en menos de un minuto), continuidad de la operación (RQ-17, alternativa cuando falla el internet), usabilidad en dispositivo móvil (RQ-18) y seguridad de los datos personales (RQ-24). Las tres restricciones son la duración máxima del turno de una hora (RQ-15), la revisión de cada rutina por una persona responsable (RQ-21) y la limitación de los datos solicitados en la inscripción (RQ-25). RQ-15 se origina en una regla que el estudiante de E2 describe como vigente en el gimnasio, por lo que debe confirmarse con la UBU.
+Predominan los requisitos funcionales, con 18 de 25. Esto responde a que las preguntas de las entrevistas se centraron en lo que los estudiantes hacen en el gimnasio, como inscribirse, consultar cupos, ingresar y entrenar. Los cuatro requisitos no funcionales corresponden a rendimiento (RQ-11, registro de ingreso en menos de un minuto), continuidad de la operación (RQ-17, registro manual cuando falla el internet), usabilidad en dispositivo móvil (RQ-18) y seguridad de los datos personales (RQ-24). Las tres restricciones son la duración máxima del turno de una hora (RQ-15), la revisión de cada rutina por una persona responsable (RQ-21) y la limitación de los datos solicitados en la inscripción (RQ-25). RQ-15 se origina en una regla que el estudiante de E2 describe como vigente en el gimnasio, por lo que debe confirmarse con la UBU.
 
 La Tabla~\ref{tab:clasificacion-area} presenta la distribución por área del dominio.
 
@@ -424,9 +426,9 @@ La Tabla~\ref{tab:moscow} presenta la categoría y la justificación de cada req
 	RQ-14 & Should & Ayuda al encargado a controlar los excesos, pero su rol no fue elicitado y requiere validación.\\
 	RQ-15 & Must & Es la regla que da sentido al control de turnos. E2 la describe como vigente y debe confirmarse con la UBU.\\
 	RQ-16 & Could & Fue mencionado solo por E3 y el encargado no fue entrevistado. Mejora la operación, pero no es indispensable al inicio.\\
-	RQ-17 & Won't & Ambos estudiantes señalaron fallas de internet. Su solución exige definir un procedimiento alterno con la UBU, por lo que se difiere. Mientras tanto se mantiene el registro manual actual.\\
+	RQ-17 & Won't & Ambos estudiantes señalaron fallas de internet. Su solución exige definir con la UBU un procedimiento alterno, por lo que se difiere. Mientras tanto se mantiene el registro manual actual.\\
 	RQ-18 & Must & E3 usaría el sistema desde el celular y E2 pidió reservar desde el celular o la computadora. Sin acceso móvil, el sistema no cumple su propósito.\\
-	RQ-19 & Could & E3 prefiere la notificación en la aplicación y el correo es una segunda opción. Los avisos funcionan con un solo canal.\\
+	RQ-19 & Could & E3 pide recibir los avisos en la aplicación. Es un canal de entrega de los avisos de RQ-08, RQ-09 y RQ-13, que pueden darse por otro medio en la primera versión.\\
 	RQ-20 & Should & Responde a que ambos obtienen su rutina de internet o redes sociales. En Kano tuvo la categoría menos firme, con 6 respuestas O y 5 A.\\
 	RQ-21 & Should & Da confianza en la rutina según E3. Se prioriza igual que RQ-20, porque sin revisión no debe mostrarse ninguna rutina.\\
 	RQ-22 & Should & Define el contenido mínimo de la rutina y se prioriza igual que RQ-20, de la que depende.\\
@@ -437,6 +439,8 @@ La Tabla~\ref{tab:moscow} presenta la categoría y la justificación de cada req
 }
 
 La distribución resultante es de 10 requisitos Must (40\,\%), 11 Should (44\,\%), 3 Could (12\,\%) y 1 Won't (4\,\%). Los Must cubren el núcleo del problema que describen ambas entrevistas: inscribirse en un solo paso, conocer y reservar cupo, registrar la entrada y la salida, limitar la duración del turno, usar el sistema desde el celular y proteger los datos. Los Should agregan avisos, apoyo al encargado y la rutina revisada, que dependen de ese núcleo. Los requisitos RQ-14, RQ-15 y RQ-25 dependen de decisiones de la UBU, por lo que su categoría puede cambiar al validarla.
+
+Los requisitos RQ-10, RQ-12 y RQ-18 necesitan conexión a internet. Mientras RQ-17 quede fuera de esta versión, los periodos sin conexión se cubren con el registro manual que el gimnasio usa hoy.
 
 \subsection{Análisis Kano}\label{sec:kano}
 
@@ -486,7 +490,7 @@ Solo una respuesta fue inversa (R) y ninguna fue cuestionable (Q). La clasificac
 
 \subsection{Comparación entre MoSCoW y Kano}
 
-La Tabla~\ref{tab:comparacion} compara las cinco características del cuestionario Kano con los requisitos que les corresponden en MoSCoW. Los otros 18 requisitos no tienen par funcional y disfuncional, por lo que no se comparan \cite{wiegers2013}.
+La Tabla~\ref{tab:comparacion} compara la categoría Kano de las cinco características con la prioridad MoSCoW de los requisitos que les corresponden \cite{wiegers2013}. Los otros 18 requisitos no tienen par funcional y disfuncional, por lo que no se comparan.
 
 \begin{table}[H]
 	\centering
@@ -526,17 +530,17 @@ La Figura~\ref{fig:clases} presenta el diagrama de clases del dominio, con 12 cl
 
 \section{Negociación}
 
-Los conflictos se identifican a partir de las dos entrevistas y se clasifican como de datos, de intereses, de valores, de relación o estructurales \cite{wiegers2013,swebok2024}. La posición de la UBU y del encargado se infiere de lo que describen los estudiantes y debe confirmarse con ellos.
+Los conflictos se identifican a partir de las dos entrevistas y se clasifican como de datos, de intereses, de valores, de relación o estructurales \cite{wiegers2013,swebok2024}. La posición de la UBU y del encargado se infiere de lo que describen los estudiantes y debe confirmarse con ellos. Como no hubo una sesión de negociación con las partes, las estrategias de la Tabla~\ref{tab:conflictos} son propuestas del equipo que quedan por validar.
 
 \begin{table}[H]
 	\centering
-	\caption{Conflictos entre partes interesadas y estrategia de resolución.}
+	\caption{Conflictos entre partes interesadas y propuesta de resolución.}
 	\label{tab:conflictos}
 	\small
 	\rowcolors{2}{rowgray}{white}
 	\begin{tabularx}{\textwidth}{l Y Y l Y}
 		\toprule
-		\rowcolor{uteqverde}\textcolor{white}{\textbf{ID}} & \textcolor{white}{\textbf{Conflicto}} & \textcolor{white}{\textbf{Partes involucradas}} & \textcolor{white}{\textbf{Tipo}} & \textcolor{white}{\textbf{Estrategia de resolución aplicada}}\\
+		\rowcolor{uteqverde}\textcolor{white}{\textbf{ID}} & \textcolor{white}{\textbf{Conflicto}} & \textcolor{white}{\textbf{Partes involucradas}} & \textcolor{white}{\textbf{Tipo}} & \textcolor{white}{\textbf{Estrategia de resolución propuesta}}\\
 		\midrule
 		C1 & Algunos usuarios permanecen más de la hora permitida y los que llegan a su turno esperan por las máquinas ocupadas. & Estudiantes que exceden su turno y estudiantes que esperan. & Intereses & Turno máximo de una hora con aviso previo y registro de salida (RQ-12, RQ-13 y RQ-15). Se permite reservar otro turno si hay cupo (RQ-06).\\
 		C2 & La ficha vigente pide condición médica y teléfono de emergencia, pero una estudiante no entregaría datos de salud ni su celular personal. & Estudiantes y UBU. & Intereses & Solicitar solo los datos mínimos (RQ-25), registrar la aceptación del acta de responsabilidad (RQ-04) y definir con la UBU qué dato adicional es indispensable.\\
@@ -545,11 +549,11 @@ Los conflictos se identifican a partir de las dos entrevistas y se clasifican co
 	\end{tabularx}
 \end{table}
 
-\textbf{Conflicto C1 (permanencia en sala):} En E2-P13 y E3-P15 algunas personas se quedan hasta hora y media o toda la tarde, y quienes llegan a su turno esperan. Es un conflicto de \emph{intereses}, porque ambos grupos quieren las mismas máquinas. La estrategia es ganar-ganar: quien entrena recibe un aviso antes del fin de su turno y puede reservar otro, y quien espera cuenta con un control de salidas.
+\textbf{Conflicto C1 (permanencia en sala):} En E2-P13 y E3-P15 algunas personas se quedan hasta hora y media o toda la tarde, y quienes llegan a su turno esperan. Es un conflicto de \emph{intereses}, porque ambos grupos quieren las mismas máquinas. Se propone una estrategia ganar-ganar: quien entrena recibe un aviso antes del fin de su turno y puede reservar otro, y quien espera cuenta con un control de salidas.
 
-\textbf{Conflicto C2 (datos personales):} En E2-P04 la ficha pide datos de salud y teléfono de emergencia, y en E3-P28 la estudiante no los entregaría. Es un conflicto de \emph{intereses}. La estrategia es de compromiso: se recogen solo los datos mínimos y la UBU decide si algún dato de salud es indispensable \cite{lopdp2021}.
+\textbf{Conflicto C2 (datos personales):} En E2-P04 la ficha pide datos de salud y teléfono de emergencia, y en E3-P28 la estudiante no los entregaría. Es un conflicto de \emph{intereses}. Se propone una estrategia de compromiso: se recogen solo los datos mínimos y la UBU decide si algún dato de salud es indispensable \cite{lopdp2021}.
 
-\textbf{Conflicto C3 (inscripción en dos unidades):} En E3-P05 y E3-P06 la inscripción tardó casi tres días por los horarios de TIC, y en E2-P07 se describe como tediosa. Es un conflicto \emph{estructural}, porque nace de que el proceso está repartido entre dos unidades. La estrategia es un formulario único en línea, de modo que cada unidad conserve su función.
+\textbf{Conflicto C3 (inscripción en dos unidades):} En E3-P05 y E3-P06 la inscripción tardó casi tres días por los horarios de TIC, y en E2-P07 se describe como tediosa. Es un conflicto \emph{estructural}, porque nace de que el proceso está repartido entre dos unidades. Se propone un formulario único en línea, de modo que cada unidad conserve su función.
 
 \section{Conclusiones}
 
