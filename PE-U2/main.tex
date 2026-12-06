@@ -336,7 +336,56 @@ Los requisitos RQ-04 y RQ-25 deben validarse con la responsable de la UBU. En E2
 
 \subsection{Clasificación de requisitos}
 
-\pendiente{Criterio de clasificación y distribución de los requisitos por categoría.}
+Los 25 requisitos de la Tabla~\ref{tab:trazabilidad} se clasifican con dos criterios. El primero es el tipo de requisito, que puede ser funcional, no funcional o restricción \cite{swebok2024,wiegers2013}. Un requisito es funcional cuando describe un servicio o un comportamiento que el sistema debe ofrecer. Es no funcional cuando fija una propiedad de calidad con la que el sistema debe prestar ese servicio, como el tiempo de respuesta o la continuidad de la operación. Es una restricción cuando limita las opciones de solución o de proceso por una regla institucional o por una decisión ya tomada. El segundo criterio es el área del dominio, que agrupa los requisitos según el momento del uso del gimnasio en que se originan.
+
+La Tabla~\ref{tab:clasificacion-tipo} presenta la distribución por tipo.
+
+\begin{table}[H]
+	\centering
+	\caption{Distribución de los requisitos por tipo.}
+	\label{tab:clasificacion-tipo}
+	\small
+	\rowcolors{2}{rowgray}{white}
+	\begin{tabularx}{\textwidth}{l l l Y}
+		\toprule
+		\rowcolor{uteqverde}\textcolor{white}{\textbf{Tipo}} & \textcolor{white}{\textbf{Cantidad}} & \textcolor{white}{\textbf{Porcentaje}} & \textcolor{white}{\textbf{Requisitos}}\\
+		\midrule
+		Funcional & 18 & 72\,\% & RQ-01 a RQ-10, RQ-12 a RQ-14, RQ-16, RQ-19, RQ-20, RQ-22 y RQ-23\\
+		No funcional & 4 & 16\,\% & RQ-11, RQ-17, RQ-18 y RQ-24\\
+		Restricción & 3 & 12\,\% & RQ-15, RQ-21 y RQ-25\\
+		\midrule
+		\textbf{Total} & \textbf{25} & \textbf{100\,\%} & \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+Predominan los requisitos funcionales, con 18 de 25. Esto responde a que las preguntas de las entrevistas se centraron en lo que los estudiantes hacen en el gimnasio, como inscribirse, consultar cupos, ingresar y entrenar. Los cuatro requisitos no funcionales corresponden a rendimiento (RQ-11, registro de ingreso en menos de un minuto), continuidad de la operación (RQ-17, alternativa cuando falla el internet), usabilidad en dispositivo móvil (RQ-18) y seguridad de los datos personales (RQ-24). Las tres restricciones son la duración máxima del turno de una hora (RQ-15), la revisión de cada rutina por una persona responsable (RQ-21) y la limitación de los datos solicitados en la inscripción (RQ-25). RQ-15 se origina en una regla que el estudiante de E2 describe como vigente en el gimnasio, por lo que debe confirmarse con la UBU.
+
+La Tabla~\ref{tab:clasificacion-area} presenta la distribución por área del dominio.
+
+\begin{table}[H]
+	\centering
+	\caption{Distribución de los requisitos por área del dominio.}
+	\label{tab:clasificacion-area}
+	\small
+	\rowcolors{2}{rowgray}{white}
+	\begin{tabularx}{\textwidth}{Y l l Y}
+		\toprule
+		\rowcolor{uteqverde}\textcolor{white}{\textbf{Área}} & \textcolor{white}{\textbf{Cantidad}} & \textcolor{white}{\textbf{Porcentaje}} & \textcolor{white}{\textbf{Requisitos}}\\
+		\midrule
+		Inscripción & 4 & 16\,\% & RQ-01 a RQ-04\\
+		Cupos y reservas & 5 & 20\,\% & RQ-05 a RQ-09\\
+		Ingreso y permanencia & 7 & 28\,\% & RQ-10 a RQ-16\\
+		Acceso y disponibilidad del servicio & 3 & 12\,\% & RQ-17 a RQ-19\\
+		Rutinas y orientación & 4 & 16\,\% & RQ-20 a RQ-23\\
+		Datos personales & 2 & 8\,\% & RQ-24 y RQ-25\\
+		\midrule
+		\textbf{Total} & \textbf{25} & \textbf{100\,\%} & \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+Las áreas con más requisitos son ingreso y permanencia (7) y cupos y reservas (5). Ambas coinciden con los problemas que más se repiten en las dos entrevistas: no saber si hay cupo antes de ir, esperar por máquinas ocupadas y la falta de control del tiempo de permanencia. Seis requisitos tienen respaldo en el cuestionario Kano (RQ-01, RQ-05, RQ-06, RQ-09, RQ-20 y RQ-23), y los demás se apoyan solo en las entrevistas. Esta clasificación es la base de la priorización con MoSCoW de la sección siguiente.
 
 \subsection{Priorización con MoSCoW}
 
