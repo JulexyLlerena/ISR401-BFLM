@@ -153,6 +153,8 @@ La entrevista semiestructurada se aplica a dos estudiantes usuarios. Combina un 
 
 El cuestionario Kano se dirige a estudiantes de la UTEQ que usan o podrían usar el gimnasio. Consiste en formular a un número mayor de personas las mismas preguntas en pares funcional y disfuncional, lo que permite clasificar cada característica y contrastar con una muestra más amplia lo hallado en las entrevistas. Una sola aplicación sirve, por tanto, a la segunda técnica y al análisis Kano.
 
+Con la información obtenida, el equipo consolida los requisitos, los clasifica, los prioriza con MoSCoW y Kano, elabora el modelo conceptual y negocia los conflictos entre partes interesadas \cite{swebok2024,wiegers2013}.
+
 Los instrumentos del plan son:
 
 % Lista de instrumentos
@@ -190,7 +192,7 @@ Los instrumentos del plan son:
 
 \subsection{Diseño y consentimiento informado}\label{sec:guion}
 
-Las dos entrevistas son semiestructuradas y usan el mismo guion, dirigido a estudiantes usuarios del gimnasio (Tabla~\ref{tab:guiones}). El guion tiene una apertura, bloques de preguntas principales con repreguntas preparadas y un cierre. Las preguntas principales se numeran P1, P2, \ldots{} y en la tabla de trazabilidad se citan con el código de la entrevista, por ejemplo E2-P05. Los códigos E2 y E3 se mantienen igual que en las transcripciones, por eso no existe E1. En cada entrevista participa al menos un integrante del equipo, que conduce y toma notas.
+Las dos entrevistas son semiestructuradas y parten de un guion común dirigido a estudiantes usuarios del gimnasio (Tabla~\ref{tab:guiones}). En E2 se aplicó una versión corta de 20 preguntas y en E3 una versión ampliada de 35 preguntas, que añade preguntas sobre confianza en la rutina, datos personales, avisos y cierre. El guion tiene una apertura, bloques de preguntas principales con repreguntas preparadas y un cierre. Las preguntas se numeran P01, P02, \ldots{} y en la tabla de trazabilidad se citan con el código de la entrevista, por ejemplo E2-P09. Los códigos E2 y E3 se mantienen igual que en las transcripciones, por eso no existe E1. En cada entrevista participa al menos un integrante del equipo, que conduce y toma notas.
 
 \begin{table}[H]
 	\centering
@@ -202,13 +204,13 @@ Las dos entrevistas son semiestructuradas y usan el mismo guion, dirigido a estu
 		\toprule
 		\rowcolor{uteqverde}\textcolor{white}{\textbf{Código}} & \textcolor{white}{\textbf{Código del proyecto}} & \textcolor{white}{\textbf{Rol}} & \textcolor{white}{\textbf{Objetivo}} & \textcolor{white}{\textbf{Preguntas}} & \textcolor{white}{\textbf{Duración estimada}}\\
 		\midrule
-		E2 & UTEQFIT-P02 & Estudiante usuario del gimnasio & Conocer la experiencia con la inscripción, los horarios y cupos, la permanencia en sala y la obtención de la rutina. & 17 & 30 a 35 min\\
-		E3 & UTEQFIT-P03 & Estudiante usuario del gimnasio & Igual al de E2, con otro participante. & 17 & 30 a 35 min\\
+		E2 & UTEQFIT-P02 & Estudiante usuario del gimnasio & Conocer la experiencia con la inscripción, los horarios y cupos, la permanencia en sala y la obtención de la rutina. & 20 & 30 a 35 min\\
+		E3 & UTEQFIT-P03 & Estudiante usuario del gimnasio & Igual al de E2, con otra participante y con preguntas adicionales sobre datos personales, avisos y confianza en la rutina. & 35 & 30 a 35 min\\
 		\bottomrule
 	\end{tabularx}
 \end{table}
 
-Los bloques del guion son contexto y perfil (P1), inscripción (P2 y P3), horarios, cupos y permanencia (P4 a P7), rutinas y orientación (P8 a P10), uso de un sistema digital (P11 a P14) y cierre y prioridades (P15 a P17).
+Los bloques del guion son contexto y perfil (P01 a P03), inscripción (P04 a P08), horarios, cupos y permanencia (P09 a P17 en E3 y P09 a P15 en E2), rutinas y orientación (P18 a P22 en E3 y P16 a P18 en E2), uso de un sistema digital (P23 a P30 en E3 y P19 a P20 en E2) y cierre y prioridades (P31 a P35, solo en E3).
 
 En la apertura, los entrevistadores se presentan y explican el propósito de la entrevista. Después se lee y se firma el consentimiento informado, se pide permiso para grabar el audio y se aclara que la persona puede omitir cualquier pregunta y que no se le preguntará por lesiones, diagnósticos ni otros datos de salud. En el cierre se resume lo entendido para que el entrevistado lo confirme, se agradece su tiempo y se acuerda el siguiente contacto.
 
@@ -227,7 +229,7 @@ El consentimiento informado explica el propósito de la práctica, el uso acadé
 		\rowcolor{uteqverde}\textcolor{white}{\textbf{Código}} & \textcolor{white}{\textbf{Código del proyecto}} & \textcolor{white}{\textbf{Rol}} & \textcolor{white}{\textbf{Fecha}} & \textcolor{white}{\textbf{Duración}} & \textcolor{white}{\textbf{Entrevistadores}}\\
 		\midrule
 		E2 & UTEQFIT-P02 & Estudiante usuario del gimnasio & 04/12/2026 & 14:07 & Landy Fuertes\\
-		E3 & UTEQFIT-P03 & Estudiante usuario del gimnasio & 05/12/2026 & \pendiente{duración} & Julexy Llerena\\
+		E3 & UTEQFIT-P03 & Estudiante usuario del gimnasio & 05/12/2026 & 12:13 & Julexy Llerena\\
 		\bottomrule
 	\end{tabularx}
 \end{table}
@@ -240,7 +242,7 @@ Cada entrevista se transcribe de forma literal en un archivo propio, con la nume
 
 En la entrevista E2 (UTEQFIT-P02, 04/12/2026, 14:07) se anonimizaron los datos personales. El estudiante cursa el sexto nivel de Software y asiste de 3 a 4 veces por semana en la mañana, entre las 09:00 y las 11:00. Para inscribirse llenó una ficha impresa con sus datos personales, el horario, si tenía alguna condición médica o restricción por sobreesfuerzo, el correo y un teléfono de emergencia. También firmó un acta de responsabilidad y la entregó en el gimnasio. Comentó que no se entera de los cupos antes de ir, que hay personas que pasan de la hora máxima por turno y que nadie les avisa cuando se termina el tiempo. Saca su rutina de internet y de compañeros con más experiencia. Le parece buena idea reservar el horario y registrar la asistencia desde el celular o la computadora, aunque la conexión a internet dentro de la universidad puede limitar su uso.
 
-En la entrevista E3 (UTEQFIT-P03, 05/12/2026) se anonimizaron los datos personales. La estudiante cursa el cuarto nivel de Educación Básica y asiste dos veces por semana, los martes y los jueves, entre las 16:00 y las 17:00. Para inscribirse pasó primero por TIC, donde llenó un formulario, y después por el gimnasio, donde entregó una copia de la cédula. El trámite le tomó casi tres días porque la primera vez no encontró a la persona encargada y no sabía los horarios de atención. No tiene forma de saber si hay cupo antes de ir y una vez tuvo que esperar unos 15 minutos en la entrada porque no había espacio. El ingreso se registra con el carné y la firma en un cuaderno, y en hora pico esto puede tardar unos 5 minutos. No existe control de salida, así que algunas personas ocupan las máquinas toda la tarde. Obtiene su rutina de redes sociales y nunca la ha recibido del gimnasio. Le parece muy útil reservar turno y ver los cupos desde el celular. Pide avisos en la aplicación sobre cupos, recordatorio de la reserva y fin de turno, y que la rutina sugerida la revise alguien de la universidad. Aceptaría dar su nombre, cédula, carrera, nivel y correo institucional, pero no datos de salud, su celular personal ni datos de su familia.
+En la entrevista E3 (UTEQFIT-P03, 05/12/2026, 12:13) se anonimizaron los datos personales. La estudiante cursa el cuarto nivel de Educación Básica y asiste dos veces por semana, los martes y los jueves, entre las 16:00 y las 17:00. Para inscribirse pasó primero por TIC, donde llenó un formulario, y después por el gimnasio, donde entregó una copia de la cédula. El trámite le tomó casi tres días porque la primera vez no encontró a la persona encargada y no sabía los horarios de atención. No tiene forma de saber si hay cupo antes de ir y una vez tuvo que esperar unos 15 minutos en la entrada porque no había espacio. El ingreso se registra con el carné y la firma en un cuaderno, y en hora pico esto puede tardar unos 5 minutos. No existe control de salida, así que algunas personas ocupan las máquinas toda la tarde. Obtiene su rutina de redes sociales y nunca la ha recibido del gimnasio. Le parece muy útil reservar turno y ver los cupos desde el celular. Pide avisos en la aplicación sobre cupos, recordatorio de la reserva y fin de turno, y que la rutina sugerida la revise alguien de la universidad. Aceptaría dar su nombre, cédula, carrera, nivel y correo institucional, pero no datos de salud, su celular personal ni datos de su familia.
 
 \section{Segunda técnica}
 
@@ -283,46 +285,52 @@ La exportación de las 15 respuestas crudas se guarda sin modificaciones en \pat
 
 \section{Consolidación de requisitos}
 
-\begin{xltabular}{\textwidth}{l Y l l l}
+La Tabla~\ref{tab:trazabilidad} consolida 25 requisitos obtenidos de las dos entrevistas y del cuestionario Kano. Cada requisito se redacta con un único enunciado verificable y se enlaza con su fuente \cite{wiegers2013}. El tipo se clasifica como funcional, no funcional o restricción \cite{swebok2024}. La ubicación indica el código de la entrevista y el número de pregunta de la transcripción (por ejemplo, E3-P08) o el par de preguntas del cuestionario (por ejemplo, K2F y K2D). Las transcripciones no tienen marca de tiempo, por eso se cita la pregunta y no el minuto.
+
+{\small
+\begin{xltabular}{\textwidth}{l Y l Y Y}
 	\caption{Tabla de trazabilidad de requisitos hacia la fuente.}
 	\label{tab:trazabilidad}\\
 	\toprule
-	\rowcolor{uteqverde}\textcolor{white}{\textbf{ID}} & \textcolor{white}{\textbf{Requisito}} & \textcolor{white}{\textbf{Tipo}} & \textcolor{white}{\textbf{Fuente}} & \textcolor{white}{\textbf{Entrevista / pregunta / minuto}}\\
+	\rowcolor{uteqverde}\textcolor{white}{\textbf{ID}} & \textcolor{white}{\textbf{Requisito}} & \textcolor{white}{\textbf{Tipo}} & \textcolor{white}{\textbf{Fuente}} & \textcolor{white}{\textbf{Entrevista / pregunta}}\\
 	\midrule
 	\endfirsthead
 	\toprule
-	\rowcolor{uteqverde}\textcolor{white}{\textbf{ID}} & \textcolor{white}{\textbf{Requisito}} & \textcolor{white}{\textbf{Tipo}} & \textcolor{white}{\textbf{Fuente}} & \textcolor{white}{\textbf{Entrevista / pregunta / minuto}}\\
+	\rowcolor{uteqverde}\textcolor{white}{\textbf{ID}} & \textcolor{white}{\textbf{Requisito}} & \textcolor{white}{\textbf{Tipo}} & \textcolor{white}{\textbf{Fuente}} & \textcolor{white}{\textbf{Entrevista / pregunta}}\\
 	\midrule
 	\endhead
 	\bottomrule
 	\endfoot
 	\rowcolors{2}{rowgray}{white}
-	\reqrow{01}\\
-	\reqrow{02}\\
-	\reqrow{03}\\
-	\reqrow{04}\\
-	\reqrow{05}\\
-	\reqrow{06}\\
-	\reqrow{07}\\
-	\reqrow{08}\\
-	\reqrow{09}\\
-	\reqrow{10}\\
-	\reqrow{11}\\
-	\reqrow{12}\\
-	\reqrow{13}\\
-	\reqrow{14}\\
-	\reqrow{15}\\
-	\reqrow{16}\\
-	\reqrow{17}\\
-	\reqrow{18}\\
-	\reqrow{19}\\
-	\reqrow{20}\\
-	\reqrow{21}\\
-	\reqrow{22}\\
-	\reqrow{23}\\
-	\reqrow{24}\\
-	\reqrow{25}\\
+	RQ-01 & El sistema deberá permitir que el estudiante complete su inscripción al gimnasio en un único formulario en línea. & Funcional & Entrevistas y cuestionario Kano & E3-P08, E2-P07, K2F, K2D\\
+	RQ-02 & El sistema deberá enviar la confirmación de la inscripción al correo institucional del estudiante. & Funcional & Entrevista & E3-P08\\
+	RQ-03 & El sistema deberá indicar los datos y documentos requeridos antes de iniciar la inscripción. & Funcional & Entrevistas & E3-P06, E2-P06\\
+	RQ-04 & El sistema deberá registrar la aceptación del acta de responsabilidad por parte del estudiante durante la inscripción. & Funcional & Entrevista & E2-P04\\
+	RQ-05 & El sistema deberá mostrar los cupos disponibles por franja horaria antes de que el estudiante acuda al gimnasio. & Funcional & Entrevistas y cuestionario Kano & E2-P09, E3-P09, E3-P23, K1F, K1D\\
+	RQ-06 & El sistema deberá permitir al estudiante reservar un turno en una franja horaria con cupo disponible. & Funcional & Entrevistas y cuestionario Kano & E3-P23, E3-P31, E2-P19, K3F, K3D\\
+	RQ-07 & El sistema deberá impedir reservas que superen el cupo máximo de la franja horaria. & Funcional & Entrevistas & E3-P10, E2-P10\\
+	RQ-08 & El sistema deberá enviar al estudiante un recordatorio de su reserva. & Funcional & Entrevista & E3-P30\\
+	RQ-09 & El sistema deberá avisar al estudiante cuando se libere un cupo en el horario que eligió. & Funcional & Entrevista y cuestionario Kano & E3-P30, K4F, K4D\\
+	RQ-10 & El sistema deberá registrar la fecha y la hora de entrada del estudiante al gimnasio. & Funcional & Entrevistas & E3-P12, E2-P11\\
+	RQ-11 & El registro de ingreso deberá completarse en menos de un minuto, incluso en hora pico. & No funcional & Entrevista & E3-P13\\
+	RQ-12 & El sistema deberá registrar la hora de salida del estudiante. & Funcional & Entrevistas & E3-P14, E3-P15\\
+	RQ-13 & El sistema deberá avisar al estudiante 10 minutos antes de que termine su turno. & Funcional & Entrevistas & E3-P30, E3-P16, E2-P14\\
+	RQ-14 & El sistema deberá mostrar al encargado la lista de estudiantes que exceden el tiempo de su turno. & Funcional & Entrevistas & E2-P13, E3-P15\\
+	RQ-15 & La duración máxima de cada turno deberá ser de una hora. & Restricción & Entrevista & E2-P10, E2-P13\\
+	RQ-16 & El sistema deberá mostrar al encargado el estado de ocupación del gimnasio de forma rápida y sencilla. & Funcional & Entrevista & E3-P32\\
+	RQ-17 & El sistema deberá ofrecer una alternativa de registro que permita seguir operando cuando falle la conexión a internet. & No funcional & Entrevistas & E3-P32, E2-P20\\
+	RQ-18 & El sistema deberá poder usarse desde un teléfono celular. & No funcional & Entrevistas & E3-P25, E2-P19\\
+	RQ-19 & El sistema deberá enviar los avisos como notificación en la aplicación y, de forma alternativa, por correo institucional. & Funcional & Entrevista & E3-P30\\
+	RQ-20 & El sistema deberá sugerir una rutina inicial para principiantes según el objetivo y los días de asistencia del estudiante. & Funcional & Entrevista y cuestionario Kano & E3-P22, E3-P26, K5F, K5D\\
+	RQ-21 & Una persona responsable deberá revisar cada rutina sugerida, y la rutina deberá mostrar el nombre o cargo de quien la revisó y la fecha de revisión. & Restricción & Entrevista & E3-P26, E3-P27, E3-P34\\
+	RQ-22 & La rutina deberá indicar los ejercicios, el número de series y repeticiones y el descanso entre series. & Funcional & Entrevista & E3-P26\\
+	RQ-23 & El sistema deberá mostrar videos o indicaciones cortas sobre el uso de cada máquina. & Funcional & Entrevistas y cuestionario Kano & E3-P22, E3-P20, E2-P18, K5F, K5D\\
+	RQ-24 & El sistema deberá proteger los datos personales del estudiante contra accesos no autorizados. & No funcional & Entrevista & E3-P29\\
+	RQ-25 & El sistema deberá solicitar para la inscripción solo nombre, cédula, carrera, nivel y correo institucional. & Restricción & Entrevista & E3-P28\\
 \end{xltabular}
+}
+
+Los requisitos RQ-04 y RQ-25 deben validarse con la responsable de la UBU. En E2-P04 el estudiante describe una ficha que pide condición médica y teléfono de emergencia, mientras que en E3-P28 la estudiante no entregaría datos de salud ni su celular personal.
 
 \section{Clasificación y priorización}
 
@@ -450,7 +458,7 @@ Solo una respuesta fue inversa (R) y ninguna fue cuestionable (Q). La clasificac
 
 La información obtenida mediante la entrevista (E1) y el cuestionario Kano aplicado a los estudiantes aporta una base clara y pertinente sobre las necesidades reales del servicio del gimnasio universitario, especialmente en torno a la gestión de horarios, control de aforo, reservas y guía de uso de equipos. Sin embargo, su alcance presenta limitaciones propias de una primera etapa exploratoria y de participación parcial del grupo, por lo que requiere contrastarse con validaciones operativas adicionales y criterios administrativos formales de la Unidad de Bienestar Universitario (UBU) antes de fijar requisitos definitivos.
 
-\subsection{Información por elicitar} \label{sec:conclusiones.}
+\subsection{Información por elicitar} \label{sec:conclusiones}
 
 Queda pendiente elicitar con mayor profundidad los procedimientos operativos diarios con el \textbf{encargado o instructor del gimnasio (E2)}---como el manejo de excepciones de aforo, la verificación de firmas/fichas y el mantenimiento preventivo de máquinas---así como las políticas institucionales, normativas y restricciones formales con el \textbf{responsable de la UBU (E3)}. Asimismo, conviene ampliar la muestra del cuestionario a más usuarios activos del gimnasio y a otros estamentos universitarios para validar con mayor representatividad las funcionalidades identificadas.
 \section*{Declaración de uso de inteligencia artificial}
