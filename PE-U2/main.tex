@@ -287,11 +287,11 @@ El cuestionario obtuvo 15 respuestas, todas de estudiantes (A1). De ellas, 3 (20
 
 \subsection{Evidencia}
 
-La exportación de las 15 respuestas crudas se guarda sin modificaciones en \path{PE-U2/datos/respuestas_kano.csv}. En \path{PE-U2/evidencias/} se guardan el formulario con todas sus preguntas (\path{instrumento-kano.pdf}) y el resumen de respuestas (\path{resumen-respuestas-kano.pdf}), ambos con su entrada en el manifiesto. El formulario no recoge nombre, correo ni teléfono, por lo que los archivos se publican sin datos personales.
+La exportación de las 15 respuestas crudas se guarda sin modificaciones en \path{PE-U2/datos/respuestas_kano.csv}. En \path{PE-U2/evidencias/} se guardan el formulario con todas sus preguntas (\path{instrumento-kano.pdf}) y el resumen de respuestas (\path{resumen-respuestas-kano.pdf}). El formulario no recoge nombre, correo ni teléfono, por lo que los archivos se publican sin datos personales.
 
 \section{Consolidación de requisitos}
 
-La Tabla~\ref{tab:trazabilidad} consolida 25 requisitos obtenidos de las dos entrevistas y del cuestionario Kano. Cada requisito se redacta con un único enunciado verificable y se enlaza con su fuente \cite{wiegers2013}. El tipo se clasifica como funcional, no funcional o restricción \cite{swebok2024}. La ubicación indica el código de la entrevista y el número de pregunta de la transcripción (por ejemplo, E3-P08) o el par de preguntas del cuestionario (por ejemplo, K2F y K2D). Las transcripciones no tienen marca de tiempo, por eso se cita la pregunta y no el minuto. Los valores numéricos de RQ-11 (un minuto) y RQ-13 (diez minutos) son metas propuestas por el equipo a partir de lo descrito en E3-P13 y E3-P16, y deben validarse con el encargado y la responsable de la UBU.
+La Tabla~\ref{tab:trazabilidad} consolida 25 requisitos obtenidos de las dos entrevistas y del cuestionario Kano. Cada requisito se redacta con un único enunciado verificable y se enlaza con su fuente \cite{wiegers2013}. El tipo se clasifica como funcional, no funcional o restricción \cite{swebok2024}. La ubicación indica el código de la entrevista y el número de pregunta de la transcripción (por ejemplo, E3-P08) o el par de preguntas del cuestionario (por ejemplo, K2F y K2D). El valor de un minuto de RQ-11 es una meta propuesta por el equipo a partir de E3-P13, donde se describe un registro de menos de un minuto con poca gente y de unos 5 minutos en hora pico. Esa meta debe validarse con el encargado y la responsable de la UBU.
 
 {\small
 \begin{xltabular}{\textwidth}{l Y l Y Y}
@@ -324,8 +324,8 @@ La Tabla~\ref{tab:trazabilidad} consolida 25 requisitos obtenidos de las dos ent
 	RQ-14 & El sistema deberá mostrar al encargado la lista de estudiantes que exceden el tiempo de su turno. & Funcional & Entrevistas & E2-P13, E3-P15\\
 	RQ-15 & La duración máxima de cada turno deberá ser de una hora. & Restricción & Entrevista & E2-P10, E2-P13\\
 	RQ-16 & El sistema deberá mostrar al encargado, en una sola pantalla, el número de estudiantes que están dentro del gimnasio y los cupos libres de la franja actual. & Funcional & Entrevista & E3-P32\\
-	RQ-17 & El sistema deberá permitir registrar de forma manual las entradas y salidas ocurridas sin conexión a internet y cargarlas después en el sistema. & No funcional & Entrevistas & E3-P32, E2-P20\\
-	RQ-18 & El sistema deberá permitir consultar los cupos y reservar un turno desde un teléfono celular. & No funcional & Entrevistas & E3-P25, E2-P19\\
+	RQ-17 & El registro de entradas y salidas deberá poder continuar cuando falle la conexión a internet. & No funcional & Entrevistas & E3-P32, E2-P20\\
+	RQ-18 & Las funciones de consulta de cupos y de reserva deberán poder usarse completas desde un teléfono celular. & No funcional & Entrevistas & E3-P25, E2-P19\\
 	RQ-19 & El sistema deberá enviar los avisos al estudiante como notificación en la aplicación. & Funcional & Entrevista & E3-P30\\
 	RQ-20 & El sistema deberá sugerir una rutina inicial para principiantes según el objetivo y los días de asistencia del estudiante. & Funcional & Entrevista y cuestionario Kano & E3-P22, E3-P26, K5F, K5D\\
 	RQ-21 & Una persona responsable deberá revisar cada rutina sugerida antes de que se muestre al estudiante. & Restricción & Entrevista & E3-P26, E3-P27, E3-P34\\
@@ -365,7 +365,7 @@ La Tabla~\ref{tab:clasificacion-tipo} presenta la distribución por tipo.
 	\end{tabularx}
 \end{table}
 
-Predominan los requisitos funcionales, con 18 de 25. Esto responde a que las preguntas de las entrevistas se centraron en lo que los estudiantes hacen en el gimnasio, como inscribirse, consultar cupos, ingresar y entrenar. Los cuatro requisitos no funcionales corresponden a rendimiento (RQ-11, registro de ingreso en menos de un minuto), continuidad de la operación (RQ-17, registro manual cuando falla el internet), usabilidad en dispositivo móvil (RQ-18) y seguridad de los datos personales (RQ-24). Las tres restricciones son la duración máxima del turno de una hora (RQ-15), la revisión de cada rutina por una persona responsable (RQ-21) y la limitación de los datos solicitados en la inscripción (RQ-25). RQ-15 se origina en una regla que el estudiante de E2 describe como vigente en el gimnasio, por lo que debe confirmarse con la UBU.
+Predominan los requisitos funcionales, con 18 de 25. Esto responde a que las preguntas de las entrevistas se centraron en lo que los estudiantes hacen en el gimnasio, como inscribirse, consultar cupos, ingresar y entrenar. Los cuatro requisitos no funcionales corresponden a rendimiento (RQ-11, registro de ingreso en menos de un minuto), continuidad de la operación (RQ-17, registro cuando falla el internet), usabilidad en dispositivo móvil (RQ-18) y seguridad de los datos personales (RQ-24). Las tres restricciones son la duración máxima del turno de una hora (RQ-15), la revisión de cada rutina por una persona responsable (RQ-21) y la limitación de los datos solicitados en la inscripción (RQ-25). RQ-15 se origina en una regla que el estudiante de E2 describe como vigente en el gimnasio, por lo que debe confirmarse con la UBU.
 
 La Tabla~\ref{tab:clasificacion-area} presenta la distribución por área del dominio.
 

@@ -2,7 +2,7 @@
 - **Rol del participante:** Estudiante usuaria del gimnasio institucional
 - **Modalidad:** Semiestructurada virtual.
 - **Fecha:** 05/12/2026
-- **Duración aproximada:** [completar]
+- **Duración aproximada:** 12:13
 - **Consentimiento informado:** Firmado y almacenado en carpeta institucional privada (@uteq.edu.ec). Autorización de grabación de audio otorgada.
 
 ---
