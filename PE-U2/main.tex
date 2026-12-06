@@ -389,20 +389,54 @@ Las áreas con más requisitos son ingreso y permanencia (7) y cupos y reservas 
 
 \subsection{Priorización con MoSCoW}
 
-\begin{table}[H]
-	\centering
+Los 25 requisitos se priorizan con la técnica MoSCoW \cite{wiegers2013,swebok2024}, que los distribuye en cuatro categorías. Must son los requisitos sin los cuales el sistema no resuelve el problema central. Should son importantes pero el sistema puede operar sin ellos en una primera versión. Could son deseables y se incluyen si hay tiempo y recursos. Won't son los que se dejan fuera de esta versión, aunque pueden retomarse después. Los criterios aplicados son la frecuencia con que el problema aparece en las dos entrevistas, el respaldo del cuestionario Kano, la dependencia de otros requisitos y el costo de implementarlo. Como no se entrevistó al encargado ni a la responsable de la UBU, esta priorización es preliminar y debe validarse con ellos.
+
+La Tabla~\ref{tab:moscow} presenta la categoría y la justificación de cada requisito.
+
+{\small
+\begin{xltabular}{\textwidth}{l l Y}
 	\caption{Priorización de requisitos con MoSCoW.}
-	\label{tab:moscow}
+	\label{tab:moscow}\\
+	\toprule
+	\rowcolor{uteqverde}\textcolor{white}{\textbf{ID}} & \textcolor{white}{\textbf{Categoría}} & \textcolor{white}{\textbf{Justificación}}\\
+	\midrule
+	\endfirsthead
+	\toprule
+	\rowcolor{uteqverde}\textcolor{white}{\textbf{ID}} & \textcolor{white}{\textbf{Categoría}} & \textcolor{white}{\textbf{Justificación}}\\
+	\midrule
+	\endhead
+	\bottomrule
+	\endfoot
 	\rowcolors{2}{rowgray}{white}
-	\begin{tabularx}{\textwidth}{l l Y}
-		\toprule
-		\rowcolor{uteqverde}\textcolor{white}{\textbf{ID}} & \textcolor{white}{\textbf{Categoría}} & \textcolor{white}{\textbf{Justificación}}\\
-		\midrule
-		RQ-01 & \pendiente{Must / Should / Could / Won't} & \pendiente{Justificación}\\
-		RQ-02 & \pendiente{Must / Should / Could / Won't} & \pendiente{Justificación}\\
-		\bottomrule
-	\end{tabularx}
-\end{table}
+	RQ-01 & Must & La inscripción en dos lugares causó demoras de casi tres días en E3 y fue incómoda en E2. Es la puerta de entrada al servicio y la característica 2 de Kano fue unidimensional.\\
+	RQ-02 & Should & La confirmación por correo evita dudas sobre si la inscripción fue aprobada, pero el trámite puede completarse sin ella.\\
+	RQ-03 & Should & Reduce las dudas sobre documentos y horarios que ambos estudiantes mencionaron, aunque no impide inscribirse.\\
+	RQ-04 & Should & El acta de responsabilidad aparece solo en E2 y su contenido debe definirlo la UBU.\\
+	RQ-05 & Must & Ambos estudiantes no saben si hay cupo antes de ir. En Kano, 13 de 15 respondientes la calificaron como obligatoria o unidimensional.\\
+	RQ-06 & Must & Es el cambio que E3 pidió como primera mejora y que E2 valoró como forma de no perder el viaje. Resuelve el problema de las esperas.\\
+	RQ-07 & Must & Sin un límite de reservas por franja, la reserva no evita la saturación que describen ambos estudiantes.\\
+	RQ-08 & Should & Ayuda a que el estudiante no olvide su turno, algo que E3 mencionó como preocupación. El sistema funciona sin el recordatorio.\\
+	RQ-09 & Should & Tiene buen respaldo en Kano, con 12 de 15 respuestas obligatorias o unidimensionales. Depende de que existan las reservas, por lo que va después de ellas.\\
+	RQ-10 & Must & Reemplaza el cuaderno, que en hora pico tarda unos 5 minutos según E3, y da la base para controlar la asistencia.\\
+	RQ-11 & Should & Es una meta de calidad del registro. Se puede verificar una vez que el registro exista.\\
+	RQ-12 & Must & Sin registro de salida no se puede controlar el tiempo de permanencia, que es el problema más repetido en ambas entrevistas.\\
+	RQ-13 & Should & Responde a que nadie avisa cuando termina el turno, pero depende de RQ-10 y RQ-12.\\
+	RQ-14 & Should & Ayuda al encargado a controlar los excesos, pero su rol no fue elicitado y requiere validación.\\
+	RQ-15 & Must & Es la regla que da sentido al control de turnos. E2 la describe como vigente y debe confirmarse con la UBU.\\
+	RQ-16 & Could & Fue mencionado solo por E3 y el encargado no fue entrevistado. Mejora la operación, pero no es indispensable al inicio.\\
+	RQ-17 & Won't & Ambos estudiantes señalaron fallas de internet. Su solución exige definir un procedimiento alterno con la UBU, por lo que se difiere. Mientras tanto se mantiene el registro manual actual.\\
+	RQ-18 & Must & E3 usaría el sistema desde el celular y E2 pidió reservar desde el celular o la computadora. Sin acceso móvil, el sistema no cumple su propósito.\\
+	RQ-19 & Could & E3 prefiere la notificación en la aplicación y el correo es una segunda opción. Los avisos funcionan con un solo canal.\\
+	RQ-20 & Should & Responde a que ambos obtienen su rutina de internet o redes sociales. En Kano tuvo la categoría menos firme, con 6 respuestas O y 5 A.\\
+	RQ-21 & Should & Da confianza en la rutina según E3. Se prioriza igual que RQ-20, porque sin revisión no debe mostrarse ninguna rutina.\\
+	RQ-22 & Should & Define el contenido mínimo de la rutina y se prioriza igual que RQ-20, de la que depende.\\
+	RQ-23 & Could & E3 lo pide y E2 pregunta al encargado cómo usar las máquinas. Requiere producir contenido y no bloquea el resto del sistema.\\
+	RQ-24 & Must & El sistema maneja cédula y correo institucional, por lo que debe proteger esos datos según la normativa vigente \cite{lopdp2021}.\\
+	RQ-25 & Must & Limita los datos recogidos a lo que E3 considera aceptable y reduce el riesgo en el tratamiento de datos personales. Debe validarse con la UBU, porque la ficha de E2 pedía datos de salud.\\
+\end{xltabular}
+}
+
+La distribución resultante es de 10 requisitos Must (40\,\%), 11 Should (44\,\%), 3 Could (12\,\%) y 1 Won't (4\,\%). Los Must cubren el núcleo del problema que describen ambas entrevistas: inscribirse en un solo paso, conocer y reservar cupo, registrar la entrada y la salida, limitar la duración del turno, usar el sistema desde el celular y proteger los datos. Los Should agregan avisos, apoyo al encargado y la rutina revisada, que dependen de ese núcleo. Los requisitos RQ-14, RQ-15 y RQ-25 dependen de decisiones de la UBU, por lo que su categoría puede cambiar al validarla.
 
 \subsection{Análisis Kano}\label{sec:kano}
 
