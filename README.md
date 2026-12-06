@@ -1,23 +1,29 @@
 # ISR401-BFLM
 Repositorio para organizar tareas grupales
 
+# PLAZO DE ENTREGA GA-SUM-03 (PE-U2)
+
+## Cierre ampliado: sábado 5 de diciembre de 2026, 23:59
+
+El cierre original era el sábado 28 de noviembre de 2026 a las 23:59. La
+actividad se extendió hasta el sábado 5 de diciembre de 2026 a las 23:59.
+Se evalúa el contenido del repositorio hasta ese momento.
+
 ## Cómo clonar el repositorio
 
-```bash
-git clone https://github.com/<USUARIO>/ISR401-BFLM.git
-cd ISR401-BFLM
-```
+    git clone https://github.com/JulexyLlerena/ISR401-BFLM.git
+    cd ISR401-BFLM
 
-Todo lo necesario para regenerar cada PDF está dentro del repositorio. No se requiere ningún archivo externo.
+Todo lo necesario para regenerar cada PDF está dentro del repositorio. No se
+requiere ningún archivo externo.
 
 ## Cómo compilar GA-SUM-03 (PE-U2)
 
 Práctica experimental de elicitación y análisis de requisitos de ISR-401
 (Unidad 2), caso Sistema de Gestión del Gimnasio Universitario. Grupo BFLM.
 
-**Plazo:** el cierre original era el sábado 28 de noviembre de 2026 a las
-23:59. La actividad se extendió hasta el sábado 5 de diciembre de 2026 a las
-23:59.
+**Plazo:** cierre original el sábado 28 de noviembre de 2026 a las 23:59,
+ampliado hasta el sábado 5 de diciembre de 2026 a las 23:59.
 
 - Carpeta: `PE-U2/`
 - Archivo principal: `PE-U2/main.tex`
@@ -54,11 +60,6 @@ pdfLaTeX y pulsar Recompile.
       texlive-lang-spanish texlive-publishers
 
 En Windows o macOS basta con una instalación completa de TeX Live o MiKTeX.
-
-**Verificación:** el PDF no debe mostrar `??`, recuadros rojos de marcador
-de posición ni tablas desbordadas, y la Figura 1 debe mostrar el diagrama de
-clases. Para compilar desde cero, borrar los archivos auxiliares (`*.aux`,
-`*.toc`, `*.lof`, `*.lot`, `*.bbl`, `*.blg`, `*.out`) y repetir la secuencia.
 
 **Contenido de la carpeta `PE-U2/`:**
 
