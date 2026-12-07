@@ -1,0 +1,153 @@
+% PFC/FORM-TL-03/main.tex
+% FORM-TL-03: Taller de casos de uso del PFC en herramienta CASE
+% Compilacion: pdflatex main -> bibtex main -> pdflatex main -> pdflatex main
+
+\documentclass[11pt,a4paper]{article}
+
+% Paquetes
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage[scaled=0.92]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{float}
+\usepackage{url}
+\usepackage{setspace}
+\usepackage{fancyhdr}
+\usepackage{amssymb}
+\usepackage{makecell}
+\usepackage{seqsplit}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xltabular}
+
+\setstretch{1.1}
+\setlength{\parskip}{4pt}
+
+\newcommand{\pendiente}[1]{\textcolor{red}{[#1]}}
+
+\newcommand{\figuraopcional}[3]{%
+	\IfFileExists{figuras/#1}
+	{\includegraphics[width=#2]{figuras/#1}}
+	{\fbox{\parbox{#2}{\centering\vspace{2cm}
+				\pendiente{#3}\vspace{2cm}}}}%
+}
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+% Encabezado y pie de página
+\pagestyle{fancy}
+\setlength{\headheight}{15pt}
+\fancyhf{}
+\lhead{UTEQ \textperiodcentered{} Ingeniería de Requerimientos (ISR-401)}
+\rhead{FORM-TL-03}
+\cfoot{\thepage}
+
+\begin{document}
+
+% Portada
+\begin{titlepage}
+	\centering
+
+	{\large \textbf{UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO}}\\[0.3cm]
+	{\large Facultad de Ciencias de la Computación}\\
+	{\large Carrera de Software}\\[1.5cm]
+
+	{\Large \textbf{INGENIERÍA DE REQUERIMIENTOS}}\\[0.5cm]
+	{\large ISR-401}\\[1.5cm]
+
+	{\LARGE \textbf{FORM-TL-03}}\\[0.9cm]
+
+	\rule{0.85\textwidth}{0.5pt}\\[0.5cm]
+
+	{\large \textbf{Taller de casos de uso del PFC en herramienta CASE}}\\[0.3cm]
+
+	{\normalsize Grupo: BFLM}\\
+
+	\rule{0.85\textwidth}{0.5pt}\\[1.5cm]
+
+	\begin{flushleft}
+		\textbf{Integrantes:}
+		\begin{itemize}[noitemsep,topsep=2pt]
+			\item Basurto Anchaguano Jordan Steven
+			\item Fuertes Calvo Landy Lorena
+			\item Llerena Abril Angelina Julexy
+			\item Monserrate Ochoa Erick Ariel
+		\end{itemize}
+
+		\vspace{0.2cm}
+
+		\textbf{Nivel:} Cuarto\\[0.4cm]
+		\textbf{Paralelo:} A\\[0.4cm]
+		\textbf{Docente:} Gleiston Cicerón Guerrero Ulloa, PhD\\[0.4cm]
+		\textbf{Modalidad:} Grupal\\[0.4cm]
+		\textbf{Fecha límite de entrega:} Lunes 07 de diciembre de 2026, 23:59
+	\end{flushleft}
+
+	\vfill
+
+	{\large Quevedo -- Ecuador}\\
+	{\large 2026}
+
+\end{titlepage}
+
+% Índices
+\tableofcontents
+\listoffigures
+\listoftables
+\newpage
+
+\section{Introducción}
+% Qué se hizo en el taller y para qué sistema.
+
+\section{Herramienta CASE y proyecto del PFC}
+% Herramienta, versión y dónde está el archivo editable en el repositorio.
+
+\section{Diagrama de casos de uso}
+
+\subsection{Actores y límite del sistema}
+% Tabla de actores.
+
+\subsection{Casos de uso identificados}
+% Tabla con mínimo 6 casos: código, nombre, actor y descripción.
+
+\subsection{Diagrama}
+% \figuraopcional{diagrama-cu.pdf}{\textwidth}{Diagrama de casos de uso}
+
+\subsection{Relaciones de inclusión y extensión}
+% Cada include y extend con su justificación.
+
+\section{Especificación de casos de uso}
+% Tres casos, todos tomados del diagrama.
+
+\subsection{CU-01: Nombre del caso de uso}
+% Precondiciones, flujo principal, flujos alternativos,
+% excepciones y postcondiciones.
+
+\subsection{CU-02: Nombre del caso de uso}
+
+\subsection{CU-03: Nombre del caso de uso}
+
+\section{Historias de usuario}
+% Dos historias, de dos de los casos especificados.
+
+\subsection{HU-01 (equivalente a CU-xx)}
+% Como (rol), quiero (acción), para (beneficio).
+
+\subsection{HU-02 (equivalente a CU-xx)}
+
+\section{Declaración de uso de herramientas de IA}
+% Herramienta, versión, para qué se usó y cómo se verificó.
+
+\section{Conclusiones}
+
+% Referencias
+\bibliographystyle{IEEEtran}
+\bibliography{referencias}
+
+\end{document}
