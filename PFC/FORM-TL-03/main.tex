@@ -190,10 +190,23 @@ CU-11 & Consultar aforo actual & Encargado & RQ-16\\
 \end{xltabular}
 
 \subsection{Diagrama}
-% \figuraopcional{diagrama-cu.pdf}{\textwidth}{Diagrama de casos de uso}
+La Figura~\ref{fig:cu} muestra el diagrama de casos de uso. El estudiante
+interactúa con la inscripción, la reserva, la solicitud de rutina y el aviso de
+cupo liberado. La consulta de cupos (CU-04) y la aceptación del acta (CU-05) no
+se conectan al estudiante de forma directa, porque se ejecutan como parte de la
+reserva y de la inscripción. El encargado registra el ingreso, la salida y el
+exceso de turno, y consulta el aforo. El responsable de la UBU revisa las
+rutinas.
+
+\begin{figure}[H]
+\centering
+\figuraopcional{diagrama-cu.png}{\textwidth}{Diagrama de casos de uso}
+\caption{Diagrama de casos de uso de UteqFit-AI.}
+\label{fig:cu}
+\end{figure}
 
 \subsection{Relaciones de inclusión y extensión}
-% Cada include y extend con su justificación.
+
 
 \section{Especificación de casos de uso}
 % Tres casos, todos tomados del diagrama.
