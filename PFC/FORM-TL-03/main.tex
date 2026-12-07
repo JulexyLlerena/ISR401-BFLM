@@ -139,7 +139,27 @@ validación con la UBU.
 \section{Diagrama de casos de uso}
 
 \subsection{Actores y límite del sistema}
-% Tabla de actores.
+El sistema registra usuarios, gestiona reservas de turnos con un cupo máximo de
+26 personas por hora, controla la asistencia diaria y ofrece rutinas básicas
+revisadas por una persona responsable. En esta etapa solo atiende a estudiantes
+matriculados. Quedan fuera del límite del sistema los datos de salud y lesiones,
+y el despliegue definitivo en producción.
+
+\begin{xltabular}{\textwidth}{@{}lYY@{}}
+\caption{Actores del sistema.}\\
+\toprule
+Actor & Descripción & Casos con los que interactúa\\
+\midrule
+\endfirsthead
+Estudiante usuario & Estudiante de la UTEQ que se inscribe y usa el gimnasio. &  \\
+Encargado del gimnasio & Persona que opera el gimnasio y controla el ingreso y la salida. &  \\
+Responsable designado por la UBU & Persona que revisa las rutinas sugeridas antes de mostrarlas al estudiante. &  \\
+\bottomrule
+\end{xltabular}
+
+Docentes y personal administrativo no se modelan como actores, porque su
+incorporación al servicio todavía no está definida por la institución. La
+integración con TICs queda fuera del modelo por la misma razón.
 
 \subsection{Casos de uso identificados}
 % Tabla con mínimo 6 casos: código, nombre, actor y descripción.
