@@ -207,6 +207,18 @@ rutinas.
 
 \subsection{Relaciones de inclusión y extensión}
 
+\begin{xltabular}{\textwidth}{@{}llYY@{}}
+\caption{Relaciones entre casos de uso y su justificación.}\\
+\toprule
+Relación & Caso base y caso relacionado & Condición & Justificación\\
+\midrule
+\endfirsthead
+«include» & CU-02 incluye CU-04 & Siempre & Para reservar, el estudiante necesita ver los cupos de cada franja, así que la consulta forma parte de la reserva.\\
+«include» & CU-01 incluye CU-05 & Siempre & La inscripción no se completa sin la aceptación del acta de responsabilidad.\\
+«extend» & CU-06 extiende CU-02 & La franja elegida no tiene cupo & El aviso solo ocurre cuando la reserva no se puede hacer. La reserva funciona sin él.\\
+«extend» & CU-09 extiende CU-08 & El estudiante supera la duración del turno & Solo se marca el exceso cuando la salida se registra fuera de hora.\\
+\bottomrule
+\end{xltabular}
 
 \section{Especificación de casos de uso}
 % Tres casos, todos tomados del diagrama.
