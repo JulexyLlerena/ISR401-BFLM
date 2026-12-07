@@ -39,6 +39,21 @@
 }
 
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\cuficha}[9]{%
+\begin{xltabular}{\textwidth}{@{}>{\bfseries}p{3.2cm}Y@{}}
+\caption{#1}\\
+\toprule
+Actores & #2\\ \midrule
+Descripción & #3\\ \midrule
+Precondiciones & #4\\ \midrule
+Flujo principal & #5\\ \midrule
+Flujos alternativos & #6\\ \midrule
+Excepciones & #7\\ \midrule
+Postcondiciones & #8\\ \midrule
+Relaciones & #9\\
+\bottomrule
+\end{xltabular}}
+
 
 % Encabezado y pie de página
 \pagestyle{fancy}
@@ -103,10 +118,23 @@
 \newpage
 
 \section{Introducción}
-% Qué se hizo en el taller y para qué sistema.
 
-\section{Herramienta CASE y proyecto del PFC}
-% Herramienta, versión y dónde está el archivo editable en el repositorio.
+UteqFit-AI es el sistema propuesto para el Gimnasio Universitario de la UTEQ,
+que depende de la Unidad de Bienestar Universitario (UBU). En la entrega 1 del
+PFC (TA-PFC-E1) se observó que la inscripción y el ingreso diario se registran
+de forma manual, que el cupo es de 26 personas por hora y que no hay un
+entrenador que oriente sobre las rutinas. El sistema atiende la parte de estos
+problemas que se resuelve con software: registro de usuarios, reserva de
+turnos, control de asistencia y rutinas básicas revisadas por una persona
+responsable.
+
+Este informe corresponde al taller FORM-TL-03. Modela los casos de uso del
+sistema en StarUML 8.1.0 a partir del alcance de la entrega 1 y de los
+requisitos elicitados en la práctica PE-U2, y especifica tres casos completos
+con dos historias de usuario equivalentes \cite{pohl2025,omg2017}. Como los
+requisitos de PE-U2 son preliminares, algunas reglas quedan pendientes de
+validación con la UBU.
+
 
 \section{Diagrama de casos de uso}
 
