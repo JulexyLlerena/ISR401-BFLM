@@ -151,9 +151,9 @@ y el despliegue definitivo en producción.
 Actor & Descripción & Casos con los que interactúa\\
 \midrule
 \endfirsthead
-Estudiante usuario & Estudiante de la UTEQ que se inscribe y usa el gimnasio. &  \\
-Encargado del gimnasio & Persona que opera el gimnasio y controla el ingreso y la salida. &  \\
-Responsable designado por la UBU & Persona que revisa las rutinas sugeridas antes de mostrarlas al estudiante. &  \\
+Estudiante usuario & Estudiante de la UTEQ que se inscribe y usa el gimnasio. & CU-01 a CU-06\\
+Encargado del gimnasio & Persona que opera el gimnasio y controla el ingreso y la salida. & CU-07 a CU-09, CU-11\\
+Responsable designado por la UBU & Persona que revisa las rutinas sugeridas antes de mostrarlas al estudiante. & CU-10\\
 \bottomrule
 \end{xltabular}
 
@@ -162,7 +162,26 @@ incorporación al servicio todavía no está definida por la institución. La
 integración con TICs queda fuera del modelo por la misma razón.
 
 \subsection{Casos de uso identificados}
-% Tabla con mínimo 6 casos: código, nombre, actor y descripción.
+
+\begin{xltabular}{\textwidth}{@{}lYlY@{}}
+\caption{Casos de uso del sistema.}\\
+\toprule
+Código & Caso de uso & Actor principal & Requisitos relacionados\\
+\midrule
+\endfirsthead
+CU-01 & Inscribirse al gimnasio & Estudiante & RQ-01, RQ-02, RQ-03, RQ-25\\
+CU-02 & Reservar turno & Estudiante & RQ-06, RQ-07\\
+CU-03 & Solicitar rutina sugerida & Estudiante & RQ-20, RQ-21, RQ-22\\
+CU-04 & Consultar cupos por franja & Estudiante & RQ-05\\
+CU-05 & Aceptar acta de responsabilidad & Estudiante & RQ-04\\
+CU-06 & Recibir aviso de cupo liberado & Estudiante & RQ-09\\
+CU-07 & Registrar ingreso & Encargado & RQ-10, RQ-11\\
+CU-08 & Registrar salida & Encargado & RQ-12\\
+CU-09 & Marcar exceso de turno & Encargado & RQ-14, RQ-15\\
+CU-10 & Revisar rutina sugerida & Responsable UBU & RQ-21\\
+CU-11 & Consultar aforo actual & Encargado & RQ-16\\
+\bottomrule
+\end{xltabular}
 
 \subsection{Diagrama}
 % \figuraopcional{diagrama-cu.pdf}{\textwidth}{Diagrama de casos de uso}
