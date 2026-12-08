@@ -1,6 +1,71 @@
 # ISR401-BFLM
 Repositorio para organizar tareas grupales
 
+# PLAZO DE ENTREGA FORM-TL-03
+
+## Cierre ampliado: lunes 7 de diciembre de 2026, 23:59
+
+El cierre original era el sábado 5 de diciembre de 2026 a las 0:00. El
+docente amplió el plazo de la actividad hasta el lunes 7 de diciembre de 2026
+a las 23:59. Se evalúa el contenido del repositorio hasta ese momento.
+
+## Cómo compilar FORM-TL-03
+
+Taller de casos de uso del PFC en herramienta CASE de ISR-401 (Unidad 2).
+Casos de uso de UteqFit-AI. Grupo BFLM.
+
+- Carpeta: `PFC/FORM-TL-03/`
+- Archivo principal: `PFC/FORM-TL-03/main.tex`
+- Compilador: pdfLaTeX (en Overleaf, menú Compiler → pdfLaTeX)
+- Bibliografía: BibTeX con estilo IEEE (`IEEEtran`), archivo
+  `PFC/FORM-TL-03/referencias.bib`
+- Paquetes usados: inputenc, fontenc, babel (spanish, es-tabla), helvet,
+  geometry, enumitem, booktabs, tabularx, xltabular, graphicx, xcolor
+  (opción table), float, url, setspace, fancyhdr, amssymb, makecell,
+  seqsplit, hyperref
+- Figuras: el diagrama de casos de uso se carga desde
+  `PFC/FORM-TL-03/figuras/diagrama-cu.png`.
+
+**En local (después de clonar):**
+
+    cd PFC/FORM-TL-03
+    pdflatex main.tex
+    bibtex main
+    pdflatex main.tex
+    pdflatex main.tex
+
+El orden es obligatorio: la primera pasada genera las citas, BibTeX arma la
+bibliografía y las dos últimas resuelven referencias cruzadas, índices y
+numeración de tablas y figuras. El resultado es `PFC/FORM-TL-03/main.pdf`.
+
+**En Overleaf:** importar el repositorio o subirlo como proyecto,
+seleccionar `PFC/FORM-TL-03/main.tex` como archivo principal, elegir el
+compilador pdfLaTeX y pulsar Recompile.
+
+**Dependencias en Ubuntu o Debian:**
+
+    sudo apt install texlive-latex-base texlive-latex-recommended \
+      texlive-latex-extra texlive-fonts-recommended \
+      texlive-lang-spanish texlive-publishers
+
+En Windows o macOS basta con una instalación completa de TeX Live o MiKTeX.
+
+**Contenido de la carpeta `PFC/FORM-TL-03/`:**
+
+- `main.tex` y `main.pdf`: informe y PDF compilado.
+- `referencias.bib`: referencias en estilo IEEE.
+- `modelos/`: fuente editable del modelo de casos de uso
+  (`casos_de_uso.mdj`), elaborada en StarUML 8.1.0.
+- `figuras/`: `diagrama-cu.png`, diagrama exportado desde StarUML y usado en
+  el informe.
+
+**Evidencias:** este taller no incluye entrevistas, audios ni consentimientos,
+por lo que no hay evidencias privadas ni manifiesto. El modelo parte de los
+requisitos de la práctica PE-U2 y del alcance de la entrega 1 del PFC.
+
+**Uso de IA:** se declara en la sección de declaración de uso de IA del
+informe.
+
 # PLAZO DE ENTREGA GA-SUM-03 (PE-U2)
 
 ## Cierre ampliado: sábado 5 de diciembre de 2026, 23:59
