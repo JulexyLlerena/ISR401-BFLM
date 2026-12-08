@@ -227,7 +227,33 @@ Relación & Caso base y caso relacionado & Condición & Justificación\\
 % Precondiciones, flujo principal, flujos alternativos,
 % excepciones y postcondiciones.
 
-\subsection{CU-02: Nombre del caso de uso}
+\subsection{CU-02: Reservar turno}
+\cuficha{Especificación de CU-02.}
+{Principal: estudiante. Secundario: ninguno.}
+{El estudiante reserva un turno en una franja horaria con cupo disponible. El cupo máximo es de 26 personas por hora.}
+{\begin{itemize}[nosep,leftmargin=*]
+\item El estudiante tiene una inscripción activa.
+\item Existen franjas dentro del horario de atención del gimnasio.
+\end{itemize}}
+{\begin{enumerate}[nosep,leftmargin=*]
+\item El estudiante solicita reservar un turno.
+\item El sistema ejecuta CU-04 Consultar cupos por franja.
+\item El estudiante elige una franja con cupo.
+\item El sistema verifica que las reservas confirmadas de la franja sean menores al cupo máximo.
+\item El sistema registra la reserva como confirmada.
+\item El sistema descuenta un cupo de la franja.
+\item El sistema informa al estudiante que la reserva quedó confirmada.
+\end{enumerate}}
+{\begin{enumerate}[label=\textbf{A\arabic*.},nosep,leftmargin=*]
+\item La franja elegida no tiene cupo (paso 4): el sistema informa que está llena y ofrece otras franjas; el estudiante elige otra o termina el caso. Si desea esperar un cupo, se ejecuta CU-06.
+\item El estudiante ya tiene una reserva en esa franja (paso 4): el sistema informa la reserva existente y termina el caso.
+\end{enumerate}}
+{\begin{enumerate}[label=\textbf{E\arabic*.},nosep,leftmargin=*]
+\item La inscripción del estudiante no está activa: el sistema rechaza la solicitud e indica que debe inscribirse (CU-01).
+\item El sistema no está disponible: el sistema informa el error y no registra la reserva; el control de ingreso sigue siendo manual.
+\end{enumerate}}
+{La reserva queda confirmada y la franja tiene un cupo menos. Las reservas confirmadas de una franja nunca superan su cupo máximo.}
+{Incluye CU-04. CU-06 lo extiende cuando la franja está llena.}
 
 \subsection{CU-03: Nombre del caso de uso}
 
