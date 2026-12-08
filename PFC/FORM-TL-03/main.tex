@@ -310,10 +310,17 @@ Relación & Caso base y caso relacionado & Condición & Justificación\\
 
 
 \section{Historias de usuario}
-% Dos historias, de dos de los casos especificados.
 
-\subsection{HU-01 (equivalente a CU-xx)}
-% Como (rol), quiero (acción), para (beneficio).
+\subsection{HU-01 (equivalente a CU-02)}
+Como estudiante inscrito, quiero reservar un turno en un horario con cupo, para
+no ir al gimnasio sin saber si podré entrar.
+
+Criterios de aceptación:
+\begin{itemize}[nosep]
+\item Dado que tengo una inscripción activa, cuando elijo un horario con cupo, entonces la reserva queda confirmada.
+\item Dado que el horario ya tiene 26 reservas, cuando intento reservar, entonces el sistema me informa que no hay cupo y me muestra otros horarios.
+\item Dado que no estoy inscrito, cuando intento reservar, entonces el sistema me indica que debo inscribirme primero.
+\end{itemize}
 
 
 \subsection{HU-02 (equivalente a CU-03)}
@@ -331,6 +338,12 @@ Criterios de aceptación:
 % Herramienta, versión, para qué se usó y cómo se verificó.
 
 \section{Conclusiones}
+
+Con este trabajo modelamos en StarUML los casos de uso de UteqFit-AI: tres
+actores, once casos y cuatro relaciones de inclusión y extensión. Especificamos tres de ellos con sus flujos alternativos y excepciones (inscripción, reserva de turno y solicitud de rutina) y escribimos dos historias de usuario con sus criterios de aceptación. El modelo y el diagrama están en el repositorio.
+
+El resultado nos deja una base clara para la entrega 2 del PFC. Con la
+retroalimentación del docente ajustaremos los casos y las especificaciones antes de esa entrega.
 
 % Referencias
 \bibliographystyle{IEEEtran}
