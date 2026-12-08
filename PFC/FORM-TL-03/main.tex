@@ -89,9 +89,15 @@ Relaciones & #9\\
 	\begin{flushleft}
 		\textbf{Integrantes:}
 		\begin{itemize}[noitemsep,topsep=2pt]
-			\item Basurto Anchaguano Jordan Steven
-			\item Fuertes Calvo Landy Lorena
 			\item Llerena Abril Angelina Julexy
+			\item Fuertes Calvo Landy Lorena
+		\end{itemize}
+
+		\vspace{0.2cm}
+
+		\textbf{Integrantes que no participaron:}
+		\begin{itemize}[noitemsep,topsep=2pt]
+			\item Basurto Anchaguano Jordan Steven
 			\item Monserrate Ochoa Erick Ariel
 		\end{itemize}
 
@@ -271,12 +277,12 @@ Relación & Caso base y caso relacionado & Condición & Justificación\\
 \item El sistema informa al estudiante que la reserva quedó confirmada.
 \end{enumerate}}
 {\begin{enumerate}[label=\textbf{A\arabic*.},nosep,leftmargin=*]
-\item La franja elegida no tiene cupo (paso 4): el sistema informa que está llena y ofrece otras franjas; el estudiante elige otra o termina el caso. Si desea esperar un cupo, se ejecuta CU-06.
+\item La franja elegida no tiene cupo (paso 4): el sistema informa que está llena y ofrece otras franjas. El estudiante elige otra o termina el caso. Si desea esperar un cupo, se ejecuta CU-06.
 \item El estudiante ya tiene una reserva en esa franja (paso 4): el sistema informa la reserva existente y termina el caso.
 \end{enumerate}}
 {\begin{enumerate}[label=\textbf{E\arabic*.},nosep,leftmargin=*]
 \item La inscripción del estudiante no está activa: el sistema rechaza la solicitud e indica que debe inscribirse (CU-01).
-\item El sistema no está disponible: el sistema informa el error y no registra la reserva; el control de ingreso sigue siendo manual.
+\item El sistema no está disponible: el sistema informa el error y no registra la reserva. El control de ingreso sigue siendo manual.
 \end{enumerate}}
 {La reserva queda confirmada y la franja tiene un cupo menos. Las reservas confirmadas de una franja nunca superan su cupo máximo.}
 {Incluye CU-04. CU-06 lo extiende cuando la franja está llena.}
@@ -285,7 +291,7 @@ Relación & Caso base y caso relacionado & Condición & Justificación\\
 \subsection{CU-03: Solicitar rutina sugerida}
 \cuficha{Especificación de CU-03.}
 {Principal: estudiante. Secundario: ninguno. La revisión la hace el responsable de la UBU en CU-10.}
-{El estudiante pide una rutina básica de entrenamiento. El sistema la genera y la deja pendiente de revisión; el estudiante solo la ve como aprobada después de que el responsable la revise.}
+{El estudiante pide una rutina básica de entrenamiento. El sistema la genera y la deja pendiente de revisión. El estudiante solo la ve como aprobada después de que el responsable la revise.}
 {\begin{itemize}[nosep,leftmargin=*]
 \item El estudiante tiene una inscripción activa.
 \item La UBU designó a una persona responsable de revisar rutinas.
@@ -363,8 +369,8 @@ comprobó el resultado.
 Con este trabajo modelamos en StarUML los casos de uso de UteqFit-AI: tres
 actores, once casos y cuatro relaciones de inclusión y extensión. Especificamos tres de ellos con sus flujos alternativos y excepciones (inscripción, reserva de turno y solicitud de rutina) y escribimos dos historias de usuario con sus criterios de aceptación. El modelo y el diagrama están en el repositorio.
 
-El resultado nos deja una base clara para la entrega 2 del PFC. Con la
-retroalimentación del docente ajustaremos los casos y las especificaciones antes de esa entrega.
+Con este modelo ya se puede avanzar a la entrega 2 del PFC. Los casos y las
+especificaciones se ajustarán con la retroalimentación del docente antes de esa entrega.
 
 % Referencias
 \bibliographystyle{IEEEtran}
